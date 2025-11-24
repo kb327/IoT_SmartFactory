@@ -118,7 +118,7 @@ function createOrUpdateCharts(stationId, history) {
                 labels: labels,
                 datasets: [{ label: "Temperature", data: temps, borderWidth: 2 }]
             },
-            options: { responsive: true, scales: { y: { beginAtZero: false } } }
+            options: { responsive: true, scales: { y: { beginAtZero: false } }, plugins: {legend: { display: false } } }
         });
 
         charts[stationId].vibChart = new Chart(vibCanvas, {
@@ -127,7 +127,7 @@ function createOrUpdateCharts(stationId, history) {
                 labels: labels,
                 datasets: [{ label: "Vibration", data: vibs, borderWidth: 2 }]
             },
-            options: { responsive: true, scales: { y: { beginAtZero: true } } }
+            options: { responsive: true, scales: { y: { beginAtZero: true } }, plugins: {legend: { display: false } } }
         });
 
         charts[stationId].pitchChart = new Chart(pitchCanvas, {
@@ -136,7 +136,7 @@ function createOrUpdateCharts(stationId, history) {
                 labels: labels,
                 datasets: [{ label: "Pitch", data: pitch, borderWidth: 2 }]
             },
-            options: { responsive: true, scales: { y: { beginAtZero: true } } }
+            options: { responsive: true, scales: { y: { beginAtZero: true } }, plugins: {legend: { display: false } } }
         });
 
     } else {
@@ -166,6 +166,17 @@ function renderStations() {
         .then(r => r.json())
         .then(stations => {
             const container = document.getElementById("stations");
+
+            // 1) Zniszcz stare wykresy i wyczyść mapę charts
+            for (const id in charts) {
+                const c = charts[id];
+                if (c.tempChart)  c.tempChart.destroy();
+                if (c.vibChart)   c.vibChart.destroy();
+                if (c.pitchChart) c.pitchChart.destroy();
+                delete charts[id];
+            }
+
+            // 2) Wyczyść DOM z kart
             container.innerHTML = "";
 
             const stationIds = Object.keys(stations).sort();
@@ -239,7 +250,7 @@ function renderStations() {
 }
 
 // odświeżaj co 2 sekundy
-setInterval(renderStations, 2000);
+setInterval(renderStations, 1000);
 renderStations();
 </script>
 </body>

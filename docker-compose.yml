@@ -27,6 +27,7 @@ services:
     environment:
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
     command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
     depends_on:
       mqtt-broker:
@@ -40,6 +41,7 @@ services:
       - STATION_ID=station1
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
     depends_on:
       mqtt-broker:
         condition: service_healthy
@@ -52,6 +54,7 @@ services:
       - STATION_ID=station2
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
     depends_on:
       mqtt-broker:
         condition: service_healthy
@@ -64,6 +67,7 @@ services:
       - STATION_ID=station3
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
     depends_on:
       mqtt-broker:
         condition: service_healthy
@@ -75,6 +79,7 @@ services:
     environment:
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+      - PYTHONUNBUFFERED=1
     depends_on:
       mqtt-broker:
         condition: service_healthy

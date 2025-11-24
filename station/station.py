@@ -16,33 +16,42 @@ CMD_TOPIC = f"factory/cmd/{STATION_ID}"
 current_state = "RUNNING"
 failure_reason = None
 
+# Początkowe, stabilne wartości
+last_temp = random.uniform(45, 55)      # stabilna temperatura
+last_vib = random.uniform(0.05, 0.15)   # lekkie wibracje
+last_pitch = random.uniform(1, 4)       # delikatny przechył
 
-last_temp = random.uniform(40, 60)
-last_vib = random.uniform(0.1, 0.3)
-last_pitch = random.uniform(1, 5)
 
-def bounded_change(value, min_val, max_val, step=2.0):
+def bounded_change(value, min_val, max_val, step):
+    """
+    Zmiana wartości o niewielki krok ±step.
+    Dzięki temu dane wyglądają realistycznie.
+    """
     change = random.uniform(-step, step)
     new = value + change
     return max(min(new, max_val), min_val)
+
 
 def simulate_sensors():
     global current_state, failure_reason
     global last_temp, last_vib, last_pitch
 
     if current_state == "RUNNING":
-        last_temp = bounded_change(last_temp, 35, 75)
-        last_vib = bounded_change(last_vib, 0.0, 0.9)
-        last_pitch = bounded_change(last_pitch, 0.0, 15)
+        # Temperature now rises slightly faster
+        last_temp = bounded_change(last_temp, 35, 75, step=1.2)
+        # Vibration can accumulate faster
+        last_vib = bounded_change(last_vib, 0.0, 0.7, step=0.06)
+        # Pitch varies a bit more strongly
+        last_pitch = bounded_change(last_pitch, 0.0, 10, step=0.5)
 
-        # łagodniejsze progi awarii
-        if last_temp > 72:
+        # New failure thresholds (more realistic)
+        if last_temp > 69:
             current_state = "BROKEN"
             failure_reason = f"Overheat: {last_temp:.1f} °C"
-        elif last_vib > 0.85:
+        elif last_vib > 0.50:
             current_state = "BROKEN"
             failure_reason = f"High vibration: {last_vib:.2f}"
-        elif last_pitch > 13:
+        elif last_pitch > 8.5:
             current_state = "BROKEN"
             failure_reason = f"Unstable tilt: {last_pitch:.1f}°"
 
@@ -57,7 +66,7 @@ def simulate_sensors():
 
 
 def on_connect(client, userdata, flags, rc):
-    print(f"{STATION_ID} connected to MQTT:", rc)
+    print(f"{STATION_ID} connected to MQTT:", rc, flush=True)
     client.subscribe(CMD_TOPIC)
 
 
@@ -68,27 +77,27 @@ def on_message(client, userdata, msg):
         payload = json.loads(msg.payload.decode())
         cmd = payload.get("cmd", "")
 
-        print(f"{STATION_ID} received CMD:", cmd)
+        print(f"{STATION_ID} received CMD:", cmd, flush=True)
 
         if cmd == "STOP":
             current_state = "STOPPED"
         elif cmd == "REPAIR":
-            # naprawa: wracamy do RUNNING, czyścimy powód awarii
+            # Naprawa — reset stanu
             current_state = "RUNNING"
             failure_reason = None
 
     except Exception as e:
-        print(f"{STATION_ID} error in on_message:", e)
+        print(f"{STATION_ID} error in on_message:", e, flush=True)
 
 
 def mqtt_connect_with_retry(client):
     while True:
         try:
             client.connect(MQTT_HOST, MQTT_PORT, 60)
-            print(f"{STATION_ID} connected to broker")
+            print(f"{STATION_ID} connected to broker", flush=True)
             return
         except (ConnectionRefusedError, OSError, socket.error):
-            print(f"{STATION_ID} waiting for broker...")
+            print(f"{STATION_ID} waiting for broker...", flush=True)
             time.sleep(1)
 
 
@@ -99,7 +108,7 @@ client.on_message = on_message
 mqtt_connect_with_retry(client)
 client.loop_start()
 
-# główna pętla wysyłająca dane
+# Główna pętla wysyłająca dane
 while True:
     if current_state == "RUNNING":
         data = simulate_sensors()
@@ -113,5 +122,6 @@ while True:
             "failure_reason": failure_reason,
         }
 
+    print(STATION_ID, "→ SENSOR:", data, flush=True)
     client.publish(SENSOR_TOPIC, json.dumps(data))
-    time.sleep(5)
+    time.sleep(1)

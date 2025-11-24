@@ -1957,3 +1957,1397 @@
 1764018857: Client station3 closed its connection.
 1764018858: mosquitto version 2.0.22 terminating
 1764018858: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764020117: mosquitto version 2.0.22 starting
+1764020117: Config loaded from /mosquitto/config/mosquitto.conf.
+1764020117: Opening ipv4 listen socket on port 1883.
+1764020117: Opening ipv6 listen socket on port 1883.
+1764020117: Opening websockets listen socket on port 9001.
+1764020117: mosquitto version 2.0.22 running
+1764020120: New connection from ::1:38854 on port 1883.
+1764020120: New client connected from ::1:38854 as auto-2F05E414-0DC8-C226-65B1-5E5C422D7193 (p2, c1, k60).
+1764020120: Client auto-2F05E414-0DC8-C226-65B1-5E5C422D7193 disconnected.
+1764020121: New connection from 172.18.0.3:43813 on port 1883.
+1764020121: New client connected from 172.18.0.3:43813 as station1 (p2, c1, k60).
+1764020121: New connection from 172.18.0.5:55465 on port 1883.
+1764020121: New connection from 172.18.0.4:59907 on port 1883.
+1764020121: New client connected from 172.18.0.5:55465 as led-subscriber (p2, c1, k60).
+1764020121: New client connected from 172.18.0.4:59907 as station2 (p2, c1, k60).
+1764020121: New connection from 172.18.0.7:33379 on port 1883.
+1764020121: New client connected from 172.18.0.7:33379 as station3 (p2, c1, k60).
+1764020121: New connection from 172.18.0.6:44973 on port 1883.
+1764020121: New client connected from 172.18.0.6:44973 as manager (p2, c1, k60).
+1764020123: New connection from ::1:38870 on port 1883.
+1764020123: New client connected from ::1:38870 as auto-38381CC9-A91D-87E1-963D-746061A289C7 (p2, c1, k60).
+1764020123: Client auto-38381CC9-A91D-87E1-963D-746061A289C7 disconnected.
+1764020126: New connection from ::1:43450 on port 1883.
+1764020126: New client connected from ::1:43450 as auto-D0CCA10A-3E17-05C0-26BE-5E29D0E254A3 (p2, c1, k60).
+1764020126: Client auto-D0CCA10A-3E17-05C0-26BE-5E29D0E254A3 disconnected.
+1764020129: New connection from ::1:43466 on port 1883.
+1764020129: New client connected from ::1:43466 as auto-51D23AC9-B9C5-49E8-3339-6CFC6761F5EB (p2, c1, k60).
+1764020129: Client auto-51D23AC9-B9C5-49E8-3339-6CFC6761F5EB disconnected.
+1764020132: New connection from ::1:43480 on port 1883.
+1764020132: New client connected from ::1:43480 as auto-7F2A0BF7-F5C9-E927-880B-489E851AA3FD (p2, c1, k60).
+1764020132: Client auto-7F2A0BF7-F5C9-E927-880B-489E851AA3FD disconnected.
+1764020135: New connection from ::1:59242 on port 1883.
+1764020135: New client connected from ::1:59242 as auto-BEACF07C-C110-6EC6-3DB8-C51D6FFF7929 (p2, c1, k60).
+1764020135: Client auto-BEACF07C-C110-6EC6-3DB8-C51D6FFF7929 disconnected.
+1764020138: New connection from ::1:59256 on port 1883.
+1764020138: New client connected from ::1:59256 as auto-26C5F2C0-3859-74C7-1455-558BD96E3B40 (p2, c1, k60).
+1764020138: Client auto-26C5F2C0-3859-74C7-1455-558BD96E3B40 disconnected.
+1764020141: New connection from ::1:59258 on port 1883.
+1764020141: New client connected from ::1:59258 as auto-6C0F4BFF-538D-E79C-4496-D237E66876B5 (p2, c1, k60).
+1764020141: Client auto-6C0F4BFF-538D-E79C-4496-D237E66876B5 disconnected.
+1764020143: New connection from 172.18.0.6:53245 on port 1883.
+1764020143: New client connected from 172.18.0.6:53245 as auto-B042A386-DF44-EA93-0710-FF29B8F102D6 (p2, c1, k60).
+1764020143: Client auto-B042A386-DF44-EA93-0710-FF29B8F102D6 disconnected.
+1764020144: New connection from ::1:45908 on port 1883.
+1764020144: New client connected from ::1:45908 as auto-91A082BF-6C73-9BB5-D49C-578E75E1AE92 (p2, c1, k60).
+1764020144: Client auto-91A082BF-6C73-9BB5-D49C-578E75E1AE92 disconnected.
+1764020147: New connection from ::1:45924 on port 1883.
+1764020147: New client connected from ::1:45924 as auto-B58F6108-16E4-2BFC-563D-62095756B6A1 (p2, c1, k60).
+1764020147: Client auto-B58F6108-16E4-2BFC-563D-62095756B6A1 disconnected.
+1764020150: New connection from ::1:45928 on port 1883.
+1764020150: New client connected from ::1:45928 as auto-7BA52B91-4C00-47E8-2080-3C6B5D1C821E (p2, c1, k60).
+1764020150: Client auto-7BA52B91-4C00-47E8-2080-3C6B5D1C821E disconnected.
+1764020151: New connection from 172.18.0.6:43107 on port 1883.
+1764020151: New client connected from 172.18.0.6:43107 as auto-2BABE54E-87C3-02B3-70F4-1BB8B79BF407 (p2, c1, k60).
+1764020151: Client auto-2BABE54E-87C3-02B3-70F4-1BB8B79BF407 disconnected.
+1764020153: New connection from ::1:45934 on port 1883.
+1764020153: New client connected from ::1:45934 as auto-7816087A-41D7-C746-26BD-74A280313693 (p2, c1, k60).
+1764020153: Client auto-7816087A-41D7-C746-26BD-74A280313693 disconnected.
+1764020157: New connection from ::1:59094 on port 1883.
+1764020157: New client connected from ::1:59094 as auto-901C2A1E-96FE-812E-873F-10591E68662C (p2, c1, k60).
+1764020157: Client auto-901C2A1E-96FE-812E-873F-10591E68662C disconnected.
+1764020160: New connection from ::1:59098 on port 1883.
+1764020160: New client connected from ::1:59098 as auto-90DF9D18-F8D6-CE3F-A62F-6EE1B540C1B9 (p2, c1, k60).
+1764020160: Client auto-90DF9D18-F8D6-CE3F-A62F-6EE1B540C1B9 disconnected.
+1764020163: New connection from ::1:59106 on port 1883.
+1764020163: New client connected from ::1:59106 as auto-E1BBB8E9-8F7E-5672-9691-13CC9055570D (p2, c1, k60).
+1764020163: Client auto-E1BBB8E9-8F7E-5672-9691-13CC9055570D disconnected.
+1764020165: New connection from 172.18.0.6:59495 on port 1883.
+1764020165: New client connected from 172.18.0.6:59495 as auto-7BF15E2B-350A-6B32-F0CF-FB633B35303D (p2, c1, k60).
+1764020165: Client auto-7BF15E2B-350A-6B32-F0CF-FB633B35303D disconnected.
+1764020166: New connection from ::1:39282 on port 1883.
+1764020166: New client connected from ::1:39282 as auto-9845D7EB-E879-9248-4FB2-8A853EB58CE4 (p2, c1, k60).
+1764020166: Client auto-9845D7EB-E879-9248-4FB2-8A853EB58CE4 disconnected.
+1764020169: New connection from ::1:39284 on port 1883.
+1764020169: New client connected from ::1:39284 as auto-B55491E6-5107-6367-5C9C-FB65F603B969 (p2, c1, k60).
+1764020169: Client auto-B55491E6-5107-6367-5C9C-FB65F603B969 disconnected.
+1764020172: New connection from ::1:39298 on port 1883.
+1764020172: New client connected from ::1:39298 as auto-3F8C6F44-98A2-16B6-90E0-C16704355C10 (p2, c1, k60).
+1764020172: Client auto-3F8C6F44-98A2-16B6-90E0-C16704355C10 disconnected.
+1764020174: New connection from 172.18.0.6:58973 on port 1883.
+1764020174: New client connected from 172.18.0.6:58973 as auto-A77B7BC3-636D-9038-5B20-F60DCDB9ECCF (p2, c1, k60).
+1764020174: Client auto-A77B7BC3-636D-9038-5B20-F60DCDB9ECCF disconnected.
+1764020175: New connection from 172.18.0.6:36765 on port 1883.
+1764020175: New client connected from 172.18.0.6:36765 as auto-4007272B-B096-1F61-D3E7-F518FC8CAF71 (p2, c1, k60).
+1764020175: Client auto-4007272B-B096-1F61-D3E7-F518FC8CAF71 disconnected.
+1764020175: New connection from ::1:38938 on port 1883.
+1764020175: New client connected from ::1:38938 as auto-EA672935-D4AD-718D-CEBD-01ECFDCA828E (p2, c1, k60).
+1764020175: Client auto-EA672935-D4AD-718D-CEBD-01ECFDCA828E disconnected.
+1764020176: New connection from 172.18.0.6:40451 on port 1883.
+1764020176: New client connected from 172.18.0.6:40451 as auto-EFDC8AA7-7021-A0F8-2EA9-5B52CF7674D3 (p2, c1, k60).
+1764020176: Client auto-EFDC8AA7-7021-A0F8-2EA9-5B52CF7674D3 disconnected.
+1764020178: New connection from ::1:38950 on port 1883.
+1764020178: New client connected from ::1:38950 as auto-619AB3E0-4262-33FA-ECF3-755F5D93231F (p2, c1, k60).
+1764020178: Client auto-619AB3E0-4262-33FA-ECF3-755F5D93231F disconnected.
+1764020181: New connection from ::1:38964 on port 1883.
+1764020181: New client connected from ::1:38964 as auto-98595668-612B-991C-B0EA-DC9AB88ADBBD (p2, c1, k60).
+1764020181: Client auto-98595668-612B-991C-B0EA-DC9AB88ADBBD disconnected.
+1764020183: New connection from 172.18.0.6:49391 on port 1883.
+1764020183: New client connected from 172.18.0.6:49391 as auto-EEC61C83-4474-FC16-D46E-6B905549DA6A (p2, c1, k60).
+1764020183: Client auto-EEC61C83-4474-FC16-D46E-6B905549DA6A disconnected.
+1764020184: New connection from ::1:48682 on port 1883.
+1764020184: New client connected from ::1:48682 as auto-B45781E7-CF96-EB3E-5C20-508B70579768 (p2, c1, k60).
+1764020184: Client auto-B45781E7-CF96-EB3E-5C20-508B70579768 disconnected.
+1764020187: New connection from ::1:48692 on port 1883.
+1764020187: New client connected from ::1:48692 as auto-A175036F-E430-3A59-5C29-89EF39403798 (p2, c1, k60).
+1764020187: Client auto-A175036F-E430-3A59-5C29-89EF39403798 disconnected.
+1764020190: New connection from ::1:48696 on port 1883.
+1764020190: New client connected from ::1:48696 as auto-17BBCF63-92F8-4674-DEC3-C29A8BFAB0FF (p2, c1, k60).
+1764020190: Client auto-17BBCF63-92F8-4674-DEC3-C29A8BFAB0FF disconnected.
+1764020192: New connection from 172.18.0.6:36733 on port 1883.
+1764020192: New client connected from 172.18.0.6:36733 as auto-68A535A9-1DD8-9347-44FA-D39FDA0976BF (p2, c1, k60).
+1764020192: Client auto-68A535A9-1DD8-9347-44FA-D39FDA0976BF disconnected.
+1764020193: New connection from ::1:48698 on port 1883.
+1764020193: New client connected from ::1:48698 as auto-EE2E7614-73BF-DEFF-433F-28FF66D60F43 (p2, c1, k60).
+1764020193: Client auto-EE2E7614-73BF-DEFF-433F-28FF66D60F43 disconnected.
+1764020196: New connection from ::1:41508 on port 1883.
+1764020196: New client connected from ::1:41508 as auto-A591ADE2-A4AF-6294-FA9A-EC8191CB9468 (p2, c1, k60).
+1764020196: Client auto-A591ADE2-A4AF-6294-FA9A-EC8191CB9468 disconnected.
+1764020199: New connection from 172.18.0.6:47467 on port 1883.
+1764020199: New client connected from 172.18.0.6:47467 as auto-5A4D617D-48F6-A9FA-7805-9FECE6F0BC50 (p2, c1, k60).
+1764020199: Client auto-5A4D617D-48F6-A9FA-7805-9FECE6F0BC50 disconnected.
+1764020199: New connection from ::1:41510 on port 1883.
+1764020199: New client connected from ::1:41510 as auto-62B2281E-4ECA-7668-EAB4-59D4216FE11A (p2, c1, k60).
+1764020199: Client auto-62B2281E-4ECA-7668-EAB4-59D4216FE11A disconnected.
+1764020202: New connection from ::1:41522 on port 1883.
+1764020202: New client connected from ::1:41522 as auto-BE3A5A83-C719-E29F-78B9-038CC318A8FD (p2, c1, k60).
+1764020202: Client auto-BE3A5A83-C719-E29F-78B9-038CC318A8FD disconnected.
+1764020204: New connection from 172.18.0.6:51293 on port 1883.
+1764020204: New client connected from 172.18.0.6:51293 as auto-F6E984A3-6C9E-75B5-39B2-00D143C5CB14 (p2, c1, k60).
+1764020204: Client auto-F6E984A3-6C9E-75B5-39B2-00D143C5CB14 disconnected.
+1764020206: New connection from ::1:59550 on port 1883.
+1764020206: New client connected from ::1:59550 as auto-2A2F0DFC-E410-20D3-6E5A-8ED25FAE3A00 (p2, c1, k60).
+1764020206: Client auto-2A2F0DFC-E410-20D3-6E5A-8ED25FAE3A00 disconnected.
+1764020209: New connection from ::1:59560 on port 1883.
+1764020209: New client connected from ::1:59560 as auto-5BA4EE1E-3E47-6306-8BAE-1D4C69A1E629 (p2, c1, k60).
+1764020209: Client auto-5BA4EE1E-3E47-6306-8BAE-1D4C69A1E629 disconnected.
+1764020212: New connection from ::1:59566 on port 1883.
+1764020212: New client connected from ::1:59566 as auto-41F25F1A-6F8D-D904-40BB-DB26A8CB997E (p2, c1, k60).
+1764020212: Client auto-41F25F1A-6F8D-D904-40BB-DB26A8CB997E disconnected.
+1764020215: New connection from ::1:43406 on port 1883.
+1764020215: New client connected from ::1:43406 as auto-D938989F-7571-53E0-9AAC-452242EEAEBA (p2, c1, k60).
+1764020215: Client auto-D938989F-7571-53E0-9AAC-452242EEAEBA disconnected.
+1764020218: New connection from ::1:43414 on port 1883.
+1764020218: New client connected from ::1:43414 as auto-3013EE3F-742A-78E7-25BC-16CD3C7CA864 (p2, c1, k60).
+1764020218: Client auto-3013EE3F-742A-78E7-25BC-16CD3C7CA864 disconnected.
+1764020221: New connection from ::1:43416 on port 1883.
+1764020221: New client connected from ::1:43416 as auto-90B1422E-8B46-BBE9-0CFE-16B37B4363D9 (p2, c1, k60).
+1764020221: Client auto-90B1422E-8B46-BBE9-0CFE-16B37B4363D9 disconnected.
+1764020224: New connection from ::1:51656 on port 1883.
+1764020224: New client connected from ::1:51656 as auto-E7CA9282-8AEB-707D-CEA2-DB2F80F8F121 (p2, c1, k60).
+1764020224: Client auto-E7CA9282-8AEB-707D-CEA2-DB2F80F8F121 disconnected.
+1764020227: New connection from ::1:51668 on port 1883.
+1764020227: New client connected from ::1:51668 as auto-7E6D55D3-939E-FF39-6FCD-6BA03EE65572 (p2, c1, k60).
+1764020227: Client auto-7E6D55D3-939E-FF39-6FCD-6BA03EE65572 disconnected.
+1764020230: New connection from ::1:51680 on port 1883.
+1764020230: New client connected from ::1:51680 as auto-6AA526D5-A466-6516-B0E6-E9FF50D006B4 (p2, c1, k60).
+1764020230: Client auto-6AA526D5-A466-6516-B0E6-E9FF50D006B4 disconnected.
+1764020230: New connection from 172.18.0.6:46493 on port 1883.
+1764020230: New client connected from 172.18.0.6:46493 as auto-C325750E-2B41-5B74-12F1-9F5E8EF1A213 (p2, c1, k60).
+1764020230: Client auto-C325750E-2B41-5B74-12F1-9F5E8EF1A213 disconnected.
+1764020232: New connection from 172.18.0.6:58741 on port 1883.
+1764020232: New client connected from 172.18.0.6:58741 as auto-441D0070-1D34-667C-129C-859A98CBED5D (p2, c1, k60).
+1764020232: Client auto-441D0070-1D34-667C-129C-859A98CBED5D disconnected.
+1764020233: New connection from 172.18.0.6:45113 on port 1883.
+1764020233: New client connected from 172.18.0.6:45113 as auto-3034C4F2-3959-223A-0374-2147A064DDEE (p2, c1, k60).
+1764020233: Client auto-3034C4F2-3959-223A-0374-2147A064DDEE disconnected.
+1764020233: New connection from ::1:51692 on port 1883.
+1764020233: New client connected from ::1:51692 as auto-DA54D0B6-B26F-CDE3-101E-9A7A9BCAE4BF (p2, c1, k60).
+1764020233: Client auto-DA54D0B6-B26F-CDE3-101E-9A7A9BCAE4BF disconnected.
+1764020236: New connection from ::1:49184 on port 1883.
+1764020236: New client connected from ::1:49184 as auto-47C4C658-43A9-F932-A0E1-3B41A8E34091 (p2, c1, k60).
+1764020236: Client auto-47C4C658-43A9-F932-A0E1-3B41A8E34091 disconnected.
+1764020236: New connection from 172.18.0.6:34763 on port 1883.
+1764020236: New client connected from 172.18.0.6:34763 as auto-8BDC6B7C-AA57-B6CB-281E-7B3266A04D54 (p2, c1, k60).
+1764020236: Client auto-8BDC6B7C-AA57-B6CB-281E-7B3266A04D54 disconnected.
+1764020239: New connection from ::1:49196 on port 1883.
+1764020239: New client connected from ::1:49196 as auto-8D1D2AA9-E9A3-073A-112E-614377E4F5B6 (p2, c1, k60).
+1764020239: Client auto-8D1D2AA9-E9A3-073A-112E-614377E4F5B6 disconnected.
+1764020242: New connection from ::1:49198 on port 1883.
+1764020242: New client connected from ::1:49198 as auto-B0D78EA6-DFA4-C8CC-79A3-80281BE6199B (p2, c1, k60).
+1764020242: Client auto-B0D78EA6-DFA4-C8CC-79A3-80281BE6199B disconnected.
+1764020243: New connection from 172.18.0.6:44213 on port 1883.
+1764020243: New client connected from 172.18.0.6:44213 as auto-DFA0A9F4-1872-11C1-DA67-5D24CC630734 (p2, c1, k60).
+1764020243: Client auto-DFA0A9F4-1872-11C1-DA67-5D24CC630734 disconnected.
+1764020245: New connection from ::1:53702 on port 1883.
+1764020245: New client connected from ::1:53702 as auto-56C428F4-AC49-B943-4407-1E24C729C3E1 (p2, c1, k60).
+1764020245: Client auto-56C428F4-AC49-B943-4407-1E24C729C3E1 disconnected.
+1764020248: New connection from ::1:53708 on port 1883.
+1764020248: New client connected from ::1:53708 as auto-E9CE4A86-5F9A-F869-B982-766875B9EFA7 (p2, c1, k60).
+1764020248: Client auto-E9CE4A86-5F9A-F869-B982-766875B9EFA7 disconnected.
+1764020248: New connection from 172.18.0.6:44987 on port 1883.
+1764020248: New client connected from 172.18.0.6:44987 as auto-93B3116D-FB43-103E-0631-DFF75F3CC89F (p2, c1, k60).
+1764020248: Client auto-93B3116D-FB43-103E-0631-DFF75F3CC89F disconnected.
+1764020250: New connection from 172.18.0.6:46827 on port 1883.
+1764020250: New client connected from 172.18.0.6:46827 as auto-6734CDBB-5E69-2F25-E406-A28B99CF3530 (p2, c1, k60).
+1764020250: Client auto-6734CDBB-5E69-2F25-E406-A28B99CF3530 disconnected.
+1764020251: New connection from 172.18.0.6:52649 on port 1883.
+1764020251: New client connected from 172.18.0.6:52649 as auto-953D7EF2-FD6A-37AE-A52B-48E85494EA75 (p2, c1, k60).
+1764020251: Client auto-953D7EF2-FD6A-37AE-A52B-48E85494EA75 disconnected.
+1764020251: New connection from ::1:53724 on port 1883.
+1764020251: New client connected from ::1:53724 as auto-B388D288-A14D-5B18-C611-A3B984555230 (p2, c1, k60).
+1764020251: Client auto-B388D288-A14D-5B18-C611-A3B984555230 disconnected.
+1764020254: New connection from ::1:53318 on port 1883.
+1764020254: New client connected from ::1:53318 as auto-DCE05CDF-3EF5-5907-997F-9DB4050BD83B (p2, c1, k60).
+1764020254: Client auto-DCE05CDF-3EF5-5907-997F-9DB4050BD83B disconnected.
+1764020257: New connection from ::1:53334 on port 1883.
+1764020257: New client connected from ::1:53334 as auto-B690C907-C5BC-0E4D-36CA-04D3D09401D6 (p2, c1, k60).
+1764020257: Client auto-B690C907-C5BC-0E4D-36CA-04D3D09401D6 disconnected.
+1764020261: New connection from ::1:53336 on port 1883.
+1764020261: New client connected from ::1:53336 as auto-08EC88A1-688B-8D2B-7C00-B42A3DD22EDA (p2, c1, k60).
+1764020261: Client auto-08EC88A1-688B-8D2B-7C00-B42A3DD22EDA disconnected.
+1764020263: New connection from 172.18.0.6:45057 on port 1883.
+1764020263: New client connected from 172.18.0.6:45057 as auto-EAE7DE03-C9EF-B75D-3D4B-846416062DAC (p2, c1, k60).
+1764020263: Client auto-EAE7DE03-C9EF-B75D-3D4B-846416062DAC disconnected.
+1764020264: New connection from ::1:53350 on port 1883.
+1764020264: New client connected from ::1:53350 as auto-AE9D7327-F780-7FB5-951E-9C924BDA5D40 (p2, c1, k60).
+1764020264: Client auto-AE9D7327-F780-7FB5-951E-9C924BDA5D40 disconnected.
+1764020264: New connection from 172.18.0.6:43779 on port 1883.
+1764020264: New client connected from 172.18.0.6:43779 as auto-E58A58B2-352D-409F-D874-63338B0F6350 (p2, c1, k60).
+1764020264: Client auto-E58A58B2-352D-409F-D874-63338B0F6350 disconnected.
+1764020267: New connection from ::1:44134 on port 1883.
+1764020267: New client connected from ::1:44134 as auto-47D963D3-46D0-77BD-115E-975506B236F8 (p2, c1, k60).
+1764020267: Client auto-47D963D3-46D0-77BD-115E-975506B236F8 disconnected.
+1764020269: New connection from 172.18.0.6:59361 on port 1883.
+1764020269: New client connected from 172.18.0.6:59361 as auto-F4A8A980-AA0C-469B-7131-3122D72CFBE2 (p2, c1, k60).
+1764020269: Client auto-F4A8A980-AA0C-469B-7131-3122D72CFBE2 disconnected.
+1764020270: New connection from ::1:44140 on port 1883.
+1764020270: New client connected from ::1:44140 as auto-091B67CD-044F-3312-2154-2BB91D82CE0B (p2, c1, k60).
+1764020270: Client auto-091B67CD-044F-3312-2154-2BB91D82CE0B disconnected.
+1764020270: New connection from 172.18.0.6:50579 on port 1883.
+1764020270: New client connected from 172.18.0.6:50579 as auto-48034EB5-0068-8118-E51F-F022E3246CCB (p2, c1, k60).
+1764020270: Client auto-48034EB5-0068-8118-E51F-F022E3246CCB disconnected.
+1764020273: New connection from ::1:44156 on port 1883.
+1764020273: New client connected from ::1:44156 as auto-C94D2D4D-D709-3E69-EB57-1889C3274D13 (p2, c1, k60).
+1764020273: Client auto-C94D2D4D-D709-3E69-EB57-1889C3274D13 disconnected.
+1764020276: New connection from 172.18.0.6:56015 on port 1883.
+1764020276: New client connected from 172.18.0.6:56015 as auto-029A7E27-6418-1CA6-3862-2205B7A3A055 (p2, c1, k60).
+1764020276: Client auto-029A7E27-6418-1CA6-3862-2205B7A3A055 disconnected.
+1764020276: New connection from ::1:34440 on port 1883.
+1764020276: New client connected from ::1:34440 as auto-F3FF6BD0-BAAE-A407-62BB-156316DC6066 (p2, c1, k60).
+1764020276: Client auto-F3FF6BD0-BAAE-A407-62BB-156316DC6066 disconnected.
+1764020277: New connection from 172.18.0.6:48755 on port 1883.
+1764020277: New client connected from 172.18.0.6:48755 as auto-B43E1D64-7A55-D7EF-6947-054DDF0665AA (p2, c1, k60).
+1764020277: Client auto-B43E1D64-7A55-D7EF-6947-054DDF0665AA disconnected.
+1764020279: New connection from ::1:34454 on port 1883.
+1764020279: New client connected from ::1:34454 as auto-BF9F5DE7-C011-3336-860F-85901271E9FB (p2, c1, k60).
+1764020279: Client auto-BF9F5DE7-C011-3336-860F-85901271E9FB disconnected.
+1764020282: New connection from ::1:34470 on port 1883.
+1764020282: New client connected from ::1:34470 as auto-CD491B70-C96D-C6E7-E738-50DEF37E60A3 (p2, c1, k60).
+1764020282: Client auto-CD491B70-C96D-C6E7-E738-50DEF37E60A3 disconnected.
+1764020285: New connection from ::1:53232 on port 1883.
+1764020285: New client connected from ::1:53232 as auto-69ED5565-6130-57CB-14E6-1123FD7F5FFE (p2, c1, k60).
+1764020285: Client auto-69ED5565-6130-57CB-14E6-1123FD7F5FFE disconnected.
+1764020285: New connection from 172.18.0.6:40197 on port 1883.
+1764020285: New client connected from 172.18.0.6:40197 as auto-1F2D3148-65AC-1762-7E99-CCCC83341CB5 (p2, c1, k60).
+1764020285: Client auto-1F2D3148-65AC-1762-7E99-CCCC83341CB5 disconnected.
+1764020286: New connection from 172.18.0.6:49569 on port 1883.
+1764020286: New client connected from 172.18.0.6:49569 as auto-41267BBC-3018-1450-CE48-565737643E35 (p2, c1, k60).
+1764020286: Client auto-41267BBC-3018-1450-CE48-565737643E35 disconnected.
+1764020288: New connection from ::1:53238 on port 1883.
+1764020288: New client connected from ::1:53238 as auto-925EA96E-45C1-D722-AD2F-9721AAF94317 (p2, c1, k60).
+1764020288: Client auto-925EA96E-45C1-D722-AD2F-9721AAF94317 disconnected.
+1764020291: New connection from ::1:53246 on port 1883.
+1764020291: New client connected from ::1:53246 as auto-85AB8B96-42AA-D49F-62D3-CB0DE73E869C (p2, c1, k60).
+1764020291: Client auto-85AB8B96-42AA-D49F-62D3-CB0DE73E869C disconnected.
+1764020294: New connection from ::1:42238 on port 1883.
+1764020294: New client connected from ::1:42238 as auto-0FC73135-8474-A301-0211-8A626B6D9289 (p2, c1, k60).
+1764020294: Client auto-0FC73135-8474-A301-0211-8A626B6D9289 disconnected.
+1764020295: New connection from 172.18.0.6:41019 on port 1883.
+1764020295: New client connected from 172.18.0.6:41019 as auto-346DB452-F0AF-5FDF-0104-B824E09700BD (p2, c1, k60).
+1764020295: Client auto-346DB452-F0AF-5FDF-0104-B824E09700BD disconnected.
+1764020297: New connection from ::1:42244 on port 1883.
+1764020297: New client connected from ::1:42244 as auto-5ABE6437-2C89-89D2-BF3A-C95A8E72B0F0 (p2, c1, k60).
+1764020297: Client auto-5ABE6437-2C89-89D2-BF3A-C95A8E72B0F0 disconnected.
+1764020300: New connection from ::1:42250 on port 1883.
+1764020300: New client connected from ::1:42250 as auto-2EB9B4E9-C242-7CB6-25A8-46ADCED830C4 (p2, c1, k60).
+1764020300: Client auto-2EB9B4E9-C242-7CB6-25A8-46ADCED830C4 disconnected.
+1764020303: New connection from ::1:42262 on port 1883.
+1764020303: New client connected from ::1:42262 as auto-AD59FA5C-1226-4500-C60C-6A433BAF0EC9 (p2, c1, k60).
+1764020303: Client auto-AD59FA5C-1226-4500-C60C-6A433BAF0EC9 disconnected.
+1764020306: New connection from ::1:34120 on port 1883.
+1764020306: New client connected from ::1:34120 as auto-3F909DAA-DD44-AB89-09ED-B26C957CB36F (p2, c1, k60).
+1764020306: Client auto-3F909DAA-DD44-AB89-09ED-B26C957CB36F disconnected.
+1764020310: New connection from ::1:34128 on port 1883.
+1764020310: New client connected from ::1:34128 as auto-430A1660-F988-A687-CFEB-C29BEB042FF9 (p2, c1, k60).
+1764020310: Client auto-430A1660-F988-A687-CFEB-C29BEB042FF9 disconnected.
+1764020313: New connection from ::1:34132 on port 1883.
+1764020313: New client connected from ::1:34132 as auto-AB8C5508-4F4E-7E42-B606-9C7D8B87A292 (p2, c1, k60).
+1764020313: Client auto-AB8C5508-4F4E-7E42-B606-9C7D8B87A292 disconnected.
+1764020316: New connection from ::1:49356 on port 1883.
+1764020316: New client connected from ::1:49356 as auto-ED60B4D0-359E-9E11-5C29-1FB5AC7C41C4 (p2, c1, k60).
+1764020316: Client auto-ED60B4D0-359E-9E11-5C29-1FB5AC7C41C4 disconnected.
+1764020319: New connection from ::1:49372 on port 1883.
+1764020319: New client connected from ::1:49372 as auto-5C21BF0E-FE9E-5201-8C53-3D01C46D8220 (p2, c1, k60).
+1764020319: Client auto-5C21BF0E-FE9E-5201-8C53-3D01C46D8220 disconnected.
+1764020322: New connection from ::1:49380 on port 1883.
+1764020322: New client connected from ::1:49380 as auto-B60C888B-3B03-9055-C30F-EE5E09BDEC91 (p2, c1, k60).
+1764020322: Client auto-B60C888B-3B03-9055-C30F-EE5E09BDEC91 disconnected.
+1764020325: New connection from ::1:55550 on port 1883.
+1764020325: New client connected from ::1:55550 as auto-0B863279-91EF-41E2-EA38-346C40B8CDF8 (p2, c1, k60).
+1764020325: Client auto-0B863279-91EF-41E2-EA38-346C40B8CDF8 disconnected.
+1764020328: New connection from ::1:55556 on port 1883.
+1764020328: New client connected from ::1:55556 as auto-8DA95CE2-70C2-94F9-A70E-A2A0528EBB0F (p2, c1, k60).
+1764020328: Client auto-8DA95CE2-70C2-94F9-A70E-A2A0528EBB0F disconnected.
+1764020331: New connection from ::1:55572 on port 1883.
+1764020331: New client connected from ::1:55572 as auto-3AF1237B-E843-B81C-6E6C-EF64F746569C (p2, c1, k60).
+1764020331: Client auto-3AF1237B-E843-B81C-6E6C-EF64F746569C disconnected.
+1764020334: New connection from ::1:33406 on port 1883.
+1764020334: New client connected from ::1:33406 as auto-E94D487C-4825-FD31-43C5-C2D7EDA9D468 (p2, c1, k60).
+1764020334: Client auto-E94D487C-4825-FD31-43C5-C2D7EDA9D468 disconnected.
+1764020337: New connection from ::1:33414 on port 1883.
+1764020337: New client connected from ::1:33414 as auto-A92E039E-3FE5-0197-AE92-E5E8B76880CD (p2, c1, k60).
+1764020337: Client auto-A92E039E-3FE5-0197-AE92-E5E8B76880CD disconnected.
+1764020340: New connection from ::1:33426 on port 1883.
+1764020340: New client connected from ::1:33426 as auto-AC730153-BD3A-B212-4381-16B3B43C31DB (p2, c1, k60).
+1764020340: Client auto-AC730153-BD3A-B212-4381-16B3B43C31DB disconnected.
+1764020343: New connection from ::1:33440 on port 1883.
+1764020343: New client connected from ::1:33440 as auto-62F44B00-A076-B157-97B0-C69A046BC2A1 (p2, c1, k60).
+1764020343: Client auto-62F44B00-A076-B157-97B0-C69A046BC2A1 disconnected.
+1764020346: New connection from ::1:39718 on port 1883.
+1764020346: New client connected from ::1:39718 as auto-C5E48B77-C04E-8192-9EC0-F3240CADC899 (p2, c1, k60).
+1764020346: Client auto-C5E48B77-C04E-8192-9EC0-F3240CADC899 disconnected.
+1764020349: New connection from ::1:39724 on port 1883.
+1764020349: New client connected from ::1:39724 as auto-5E1BCD75-DC9B-F2F3-3EDD-178267B4E939 (p2, c1, k60).
+1764020349: Client auto-5E1BCD75-DC9B-F2F3-3EDD-178267B4E939 disconnected.
+1764020352: New connection from ::1:39732 on port 1883.
+1764020352: New client connected from ::1:39732 as auto-66B8B522-F335-B37D-1F41-8458D7D5601B (p2, c1, k60).
+1764020352: Client auto-66B8B522-F335-B37D-1F41-8458D7D5601B disconnected.
+1764020355: New connection from ::1:42346 on port 1883.
+1764020355: New client connected from ::1:42346 as auto-953C371C-C8AD-5C26-55FD-70F93A5A076D (p2, c1, k60).
+1764020355: Client auto-953C371C-C8AD-5C26-55FD-70F93A5A076D disconnected.
+1764020358: New connection from ::1:42352 on port 1883.
+1764020358: New client connected from ::1:42352 as auto-70E0FCE5-8585-F6AD-705B-C3E54FECDF57 (p2, c1, k60).
+1764020358: Client auto-70E0FCE5-8585-F6AD-705B-C3E54FECDF57 disconnected.
+1764020362: New connection from ::1:42354 on port 1883.
+1764020362: New client connected from ::1:42354 as auto-F1A4569C-2A2B-139C-B061-C91BFFCB427D (p2, c1, k60).
+1764020362: Client auto-F1A4569C-2A2B-139C-B061-C91BFFCB427D disconnected.
+1764020365: New connection from ::1:51192 on port 1883.
+1764020365: New client connected from ::1:51192 as auto-204864E0-D4B5-A418-561A-BD9FC5DA1B22 (p2, c1, k60).
+1764020365: Client auto-204864E0-D4B5-A418-561A-BD9FC5DA1B22 disconnected.
+1764020368: New connection from ::1:51206 on port 1883.
+1764020368: New client connected from ::1:51206 as auto-98A57D36-33D7-1005-4D12-98703CEFEF92 (p2, c1, k60).
+1764020368: Client auto-98A57D36-33D7-1005-4D12-98703CEFEF92 disconnected.
+1764020371: New connection from ::1:51210 on port 1883.
+1764020371: New client connected from ::1:51210 as auto-E11A87B4-FDDF-E5AA-7302-F6DFA5FCEA88 (p2, c1, k60).
+1764020371: Client auto-E11A87B4-FDDF-E5AA-7302-F6DFA5FCEA88 disconnected.
+1764020374: New connection from ::1:43962 on port 1883.
+1764020374: New client connected from ::1:43962 as auto-E652B670-D2E5-77D1-C86A-D0D696A91D5A (p2, c1, k60).
+1764020374: Client auto-E652B670-D2E5-77D1-C86A-D0D696A91D5A disconnected.
+1764020377: New connection from ::1:43974 on port 1883.
+1764020377: New client connected from ::1:43974 as auto-6F8ACF2F-F783-131F-C7F4-6F090E6651BF (p2, c1, k60).
+1764020377: Client auto-6F8ACF2F-F783-131F-C7F4-6F090E6651BF disconnected.
+1764020380: New connection from ::1:43978 on port 1883.
+1764020380: New client connected from ::1:43978 as auto-A64AE114-4C2D-0293-92E3-5CF133983361 (p2, c1, k60).
+1764020380: Client auto-A64AE114-4C2D-0293-92E3-5CF133983361 disconnected.
+1764020383: New connection from ::1:43984 on port 1883.
+1764020383: New client connected from ::1:43984 as auto-49DF6DBC-ADB2-5087-DA66-DFCA885DAD9D (p2, c1, k60).
+1764020383: Client auto-49DF6DBC-ADB2-5087-DA66-DFCA885DAD9D disconnected.
+1764020386: New connection from ::1:51442 on port 1883.
+1764020386: New client connected from ::1:51442 as auto-65A4B553-9416-320C-F647-B5F018D8B47F (p2, c1, k60).
+1764020386: Client auto-65A4B553-9416-320C-F647-B5F018D8B47F disconnected.
+1764020389: New connection from ::1:51444 on port 1883.
+1764020389: New client connected from ::1:51444 as auto-CAAD19CD-1BDE-9CD2-6E47-E676EDC0EBB1 (p2, c1, k60).
+1764020389: Client auto-CAAD19CD-1BDE-9CD2-6E47-E676EDC0EBB1 disconnected.
+1764020392: New connection from ::1:51450 on port 1883.
+1764020392: New client connected from ::1:51450 as auto-D9E4CDC1-5324-6568-3378-FDA059045063 (p2, c1, k60).
+1764020392: Client auto-D9E4CDC1-5324-6568-3378-FDA059045063 disconnected.
+1764020395: New connection from ::1:37100 on port 1883.
+1764020395: New client connected from ::1:37100 as auto-C282338A-F97C-6A6F-2F57-4F0517ACA06E (p2, c1, k60).
+1764020395: Client auto-C282338A-F97C-6A6F-2F57-4F0517ACA06E disconnected.
+1764020398: New connection from ::1:37104 on port 1883.
+1764020398: New client connected from ::1:37104 as auto-58C457F5-DE76-56F0-B006-4A1261A41E71 (p2, c1, k60).
+1764020398: Client auto-58C457F5-DE76-56F0-B006-4A1261A41E71 disconnected.
+1764020401: New connection from ::1:37106 on port 1883.
+1764020401: New client connected from ::1:37106 as auto-9FBE292C-F8CC-45A9-D77D-988503BAD813 (p2, c1, k60).
+1764020401: Client auto-9FBE292C-F8CC-45A9-D77D-988503BAD813 disconnected.
+1764020404: New connection from ::1:50048 on port 1883.
+1764020404: New client connected from ::1:50048 as auto-1783964C-D6A5-6603-EF53-E8FEC3E26D13 (p2, c1, k60).
+1764020404: Client auto-1783964C-D6A5-6603-EF53-E8FEC3E26D13 disconnected.
+1764020407: New connection from ::1:50058 on port 1883.
+1764020407: New client connected from ::1:50058 as auto-71EC46E0-86EF-B9D6-3B25-81DCA84AC22D (p2, c1, k60).
+1764020407: Client auto-71EC46E0-86EF-B9D6-3B25-81DCA84AC22D disconnected.
+1764020408: Client manager closed its connection.
+1764020410: New connection from ::1:50074 on port 1883.
+1764020410: New client connected from ::1:50074 as auto-FC8891E0-4506-7B0D-864E-CAFAF4207F8D (p2, c1, k60).
+1764020410: Client auto-FC8891E0-4506-7B0D-864E-CAFAF4207F8D disconnected.
+1764020413: New connection from ::1:50086 on port 1883.
+1764020413: New client connected from ::1:50086 as auto-E2A587F8-91FD-B529-CE70-11184EC7684A (p2, c1, k60).
+1764020413: Client auto-E2A587F8-91FD-B529-CE70-11184EC7684A disconnected.
+1764020417: New connection from ::1:54382 on port 1883.
+1764020417: New client connected from ::1:54382 as auto-9975CEF6-17D4-B8FF-455E-1A786EB68D02 (p2, c1, k60).
+1764020417: Client auto-9975CEF6-17D4-B8FF-455E-1A786EB68D02 disconnected.
+1764020418: Client station3 closed its connection.
+1764020418: Client led-subscriber closed its connection.
+1764020418: Client station1 closed its connection.
+1764020418: Client station2 closed its connection.
+1764020420: mosquitto version 2.0.22 terminating
+1764020420: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764020646: mosquitto version 2.0.22 starting
+1764020646: Config loaded from /mosquitto/config/mosquitto.conf.
+1764020646: Opening ipv4 listen socket on port 1883.
+1764020646: Opening ipv6 listen socket on port 1883.
+1764020646: Opening websockets listen socket on port 9001.
+1764020646: mosquitto version 2.0.22 running
+1764020649: New connection from ::1:36774 on port 1883.
+1764020649: New client connected from ::1:36774 as auto-6805523A-58E3-F4CA-B708-C46DC6E7DFA2 (p2, c1, k60).
+1764020649: Client auto-6805523A-58E3-F4CA-B708-C46DC6E7DFA2 disconnected.
+1764020650: New connection from 172.18.0.3:54675 on port 1883.
+1764020650: New client connected from 172.18.0.3:54675 as led-subscriber (p2, c1, k60).
+1764020650: New connection from 172.18.0.5:45719 on port 1883.
+1764020650: New client connected from 172.18.0.5:45719 as station1 (p2, c1, k60).
+1764020650: New connection from 172.18.0.4:55447 on port 1883.
+1764020650: New client connected from 172.18.0.4:55447 as station2 (p2, c1, k60).
+1764020650: New connection from 172.18.0.7:47565 on port 1883.
+1764020650: New client connected from 172.18.0.7:47565 as station3 (p2, c1, k60).
+1764020650: New connection from 172.18.0.6:41115 on port 1883.
+1764020650: New client connected from 172.18.0.6:41115 as manager (p2, c1, k60).
+1764020652: New connection from ::1:36784 on port 1883.
+1764020652: New client connected from ::1:36784 as auto-4A6B32C9-113E-D692-CF62-E2899664283E (p2, c1, k60).
+1764020652: Client auto-4A6B32C9-113E-D692-CF62-E2899664283E disconnected.
+1764020655: New connection from ::1:52822 on port 1883.
+1764020655: New client connected from ::1:52822 as auto-C8F82051-FA85-61A4-74D9-0828DC92E7B2 (p2, c1, k60).
+1764020655: Client auto-C8F82051-FA85-61A4-74D9-0828DC92E7B2 disconnected.
+1764020658: New connection from ::1:52824 on port 1883.
+1764020658: New client connected from ::1:52824 as auto-740B5988-3078-52F2-F8BF-A50A047A770A (p2, c1, k60).
+1764020658: Client auto-740B5988-3078-52F2-F8BF-A50A047A770A disconnected.
+1764020661: New connection from ::1:52828 on port 1883.
+1764020661: New client connected from ::1:52828 as auto-6B4AF172-9ED0-8342-C741-02C3D1634C5E (p2, c1, k60).
+1764020661: Client auto-6B4AF172-9ED0-8342-C741-02C3D1634C5E disconnected.
+1764020664: New connection from ::1:57330 on port 1883.
+1764020664: New client connected from ::1:57330 as auto-C7808D93-EFEC-F18A-BB3E-BC67A7C41C3B (p2, c1, k60).
+1764020664: Client auto-C7808D93-EFEC-F18A-BB3E-BC67A7C41C3B disconnected.
+1764020667: New connection from ::1:57334 on port 1883.
+1764020667: New client connected from ::1:57334 as auto-DDEF0FD5-FD16-E4DA-2DD9-0370E433F0E4 (p2, c1, k60).
+1764020667: Client auto-DDEF0FD5-FD16-E4DA-2DD9-0370E433F0E4 disconnected.
+1764020670: New connection from ::1:57344 on port 1883.
+1764020670: New client connected from ::1:57344 as auto-1DC5E277-6F90-BDF6-BEB6-A12CDFBBA30B (p2, c1, k60).
+1764020670: Client auto-1DC5E277-6F90-BDF6-BEB6-A12CDFBBA30B disconnected.
+1764020673: New connection from ::1:57360 on port 1883.
+1764020673: New client connected from ::1:57360 as auto-8C7564B9-9F03-0311-36C5-0C551575A81C (p2, c1, k60).
+1764020673: Client auto-8C7564B9-9F03-0311-36C5-0C551575A81C disconnected.
+1764020676: New connection from ::1:45342 on port 1883.
+1764020676: New client connected from ::1:45342 as auto-62D9B6BA-EE71-E4AC-E44E-D475CF5013CE (p2, c1, k60).
+1764020676: Client auto-62D9B6BA-EE71-E4AC-E44E-D475CF5013CE disconnected.
+1764020679: New connection from ::1:45356 on port 1883.
+1764020679: New client connected from ::1:45356 as auto-224F29A2-AD7D-92B6-0056-2C91939ABA77 (p2, c1, k60).
+1764020679: Client auto-224F29A2-AD7D-92B6-0056-2C91939ABA77 disconnected.
+1764020682: New connection from ::1:45372 on port 1883.
+1764020683: New client connected from ::1:45372 as auto-FB7A0A34-F35B-DC90-27FD-1CD6CF46F02B (p2, c1, k60).
+1764020683: Client auto-FB7A0A34-F35B-DC90-27FD-1CD6CF46F02B disconnected.
+1764020686: New connection from ::1:54702 on port 1883.
+1764020686: New client connected from ::1:54702 as auto-C4E6CEC4-4651-CBE2-A9E5-EA21BA07B383 (p2, c1, k60).
+1764020686: Client auto-C4E6CEC4-4651-CBE2-A9E5-EA21BA07B383 disconnected.
+1764020689: New connection from ::1:54718 on port 1883.
+1764020689: New client connected from ::1:54718 as auto-CCAD4117-C893-6DA8-BA64-726054B2A506 (p2, c1, k60).
+1764020689: Client auto-CCAD4117-C893-6DA8-BA64-726054B2A506 disconnected.
+1764020692: New connection from ::1:54730 on port 1883.
+1764020692: New client connected from ::1:54730 as auto-5B63AAB0-6EBC-FA18-07FA-2FFED50850E4 (p2, c1, k60).
+1764020692: Client auto-5B63AAB0-6EBC-FA18-07FA-2FFED50850E4 disconnected.
+1764020695: New connection from ::1:58506 on port 1883.
+1764020695: New client connected from ::1:58506 as auto-C0D397B3-BF95-792E-54ED-B70E732145DE (p2, c1, k60).
+1764020695: Client auto-C0D397B3-BF95-792E-54ED-B70E732145DE disconnected.
+1764020698: New connection from ::1:58512 on port 1883.
+1764020698: New client connected from ::1:58512 as auto-C8489DF4-13E7-210C-DCC2-BE1F6ACC0A47 (p2, c1, k60).
+1764020698: Client auto-C8489DF4-13E7-210C-DCC2-BE1F6ACC0A47 disconnected.
+1764020701: New connection from ::1:58528 on port 1883.
+1764020701: New client connected from ::1:58528 as auto-0090C009-0252-1BBE-A45C-F6E0DAFE17BE (p2, c1, k60).
+1764020701: Client auto-0090C009-0252-1BBE-A45C-F6E0DAFE17BE disconnected.
+1764020704: New connection from ::1:47694 on port 1883.
+1764020704: New client connected from ::1:47694 as auto-F6415DA4-5BA3-0A05-55DB-032F44E0DF02 (p2, c1, k60).
+1764020704: Client auto-F6415DA4-5BA3-0A05-55DB-032F44E0DF02 disconnected.
+1764020707: New connection from ::1:47700 on port 1883.
+1764020707: New client connected from ::1:47700 as auto-9CF5D7DB-7944-73FC-D802-52680556DFB5 (p2, c1, k60).
+1764020707: Client auto-9CF5D7DB-7944-73FC-D802-52680556DFB5 disconnected.
+1764020710: New connection from ::1:47708 on port 1883.
+1764020710: New client connected from ::1:47708 as auto-54A43F4A-3200-1B12-57C1-A32C2669440C (p2, c1, k60).
+1764020710: Client auto-54A43F4A-3200-1B12-57C1-A32C2669440C disconnected.
+1764020713: New connection from ::1:47710 on port 1883.
+1764020713: New client connected from ::1:47710 as auto-D0C73A8F-1BA4-40C8-FACC-CE55DD913A68 (p2, c1, k60).
+1764020713: Client auto-D0C73A8F-1BA4-40C8-FACC-CE55DD913A68 disconnected.
+1764020716: New connection from ::1:44588 on port 1883.
+1764020716: New client connected from ::1:44588 as auto-AAC13F8B-D1EB-6168-71FF-EE95969BAF3D (p2, c1, k60).
+1764020716: Client auto-AAC13F8B-D1EB-6168-71FF-EE95969BAF3D disconnected.
+1764020719: New connection from ::1:44596 on port 1883.
+1764020719: New client connected from ::1:44596 as auto-45E05C99-564D-5B72-4836-6E28895F07DB (p2, c1, k60).
+1764020719: Client auto-45E05C99-564D-5B72-4836-6E28895F07DB disconnected.
+1764020722: New connection from ::1:44600 on port 1883.
+1764020722: New client connected from ::1:44600 as auto-4709C580-D13D-1749-C916-D41AA8311BA9 (p2, c1, k60).
+1764020722: Client auto-4709C580-D13D-1749-C916-D41AA8311BA9 disconnected.
+1764020725: New connection from ::1:49498 on port 1883.
+1764020725: New client connected from ::1:49498 as auto-641F0977-7149-2070-3DFD-3DEFC6525633 (p2, c1, k60).
+1764020725: Client auto-641F0977-7149-2070-3DFD-3DEFC6525633 disconnected.
+1764020728: New connection from ::1:49504 on port 1883.
+1764020728: New client connected from ::1:49504 as auto-6D88B947-8DF2-8580-6C36-E4B4D18E4C25 (p2, c1, k60).
+1764020728: Client auto-6D88B947-8DF2-8580-6C36-E4B4D18E4C25 disconnected.
+1764020731: New connection from ::1:49514 on port 1883.
+1764020731: New client connected from ::1:49514 as auto-A1F59FD8-2954-1BFE-2747-5F74E6E837B2 (p2, c1, k60).
+1764020731: Client auto-A1F59FD8-2954-1BFE-2747-5F74E6E837B2 disconnected.
+1764020735: New connection from ::1:46528 on port 1883.
+1764020735: New client connected from ::1:46528 as auto-F2C7ADEF-0D0A-4ADC-0FA6-510E87BAF5BA (p2, c1, k60).
+1764020735: Client auto-F2C7ADEF-0D0A-4ADC-0FA6-510E87BAF5BA disconnected.
+1764020738: New connection from ::1:46538 on port 1883.
+1764020738: New client connected from ::1:46538 as auto-266AF282-2BFD-A234-9C9B-0DAABDA7D56B (p2, c1, k60).
+1764020738: Client auto-266AF282-2BFD-A234-9C9B-0DAABDA7D56B disconnected.
+1764020741: New connection from ::1:46540 on port 1883.
+1764020741: New client connected from ::1:46540 as auto-942BDF55-32A3-43C1-2A4C-E54173C7559D (p2, c1, k60).
+1764020741: Client auto-942BDF55-32A3-43C1-2A4C-E54173C7559D disconnected.
+1764020744: New connection from ::1:60938 on port 1883.
+1764020744: New client connected from ::1:60938 as auto-8762722B-9108-D38B-245A-0E07672CCDDC (p2, c1, k60).
+1764020744: Client auto-8762722B-9108-D38B-245A-0E07672CCDDC disconnected.
+1764020747: New connection from ::1:60948 on port 1883.
+1764020747: New client connected from ::1:60948 as auto-FF53E18B-F571-DFDF-6F67-E035619C6BCD (p2, c1, k60).
+1764020747: Client auto-FF53E18B-F571-DFDF-6F67-E035619C6BCD disconnected.
+1764020750: New connection from ::1:60962 on port 1883.
+1764020750: New client connected from ::1:60962 as auto-89F07069-C5BA-3AC8-7F2E-B9B867FB21E5 (p2, c1, k60).
+1764020750: Client auto-89F07069-C5BA-3AC8-7F2E-B9B867FB21E5 disconnected.
+1764020753: New connection from ::1:60972 on port 1883.
+1764020753: New client connected from ::1:60972 as auto-E600304C-FCF1-F09F-8868-6226042A1CC0 (p2, c1, k60).
+1764020753: Client auto-E600304C-FCF1-F09F-8868-6226042A1CC0 disconnected.
+1764020756: New connection from ::1:47974 on port 1883.
+1764020756: New client connected from ::1:47974 as auto-49FEA802-366B-51AE-7F66-753D7D5D5EFE (p2, c1, k60).
+1764020756: Client auto-49FEA802-366B-51AE-7F66-753D7D5D5EFE disconnected.
+1764020759: New connection from ::1:47984 on port 1883.
+1764020759: New client connected from ::1:47984 as auto-02964724-5484-8866-301A-1284B4E50EE7 (p2, c1, k60).
+1764020759: Client auto-02964724-5484-8866-301A-1284B4E50EE7 disconnected.
+1764020762: New connection from ::1:47996 on port 1883.
+1764020762: New client connected from ::1:47996 as auto-E2A3FE4C-C8AC-5FD9-50A1-ED6AB712E983 (p2, c1, k60).
+1764020762: Client auto-E2A3FE4C-C8AC-5FD9-50A1-ED6AB712E983 disconnected.
+1764020765: New connection from ::1:56030 on port 1883.
+1764020765: New client connected from ::1:56030 as auto-DD7E97E5-543D-D388-F363-76FCF858613E (p2, c1, k60).
+1764020765: Client auto-DD7E97E5-543D-D388-F363-76FCF858613E disconnected.
+1764020768: New connection from ::1:56040 on port 1883.
+1764020768: New client connected from ::1:56040 as auto-3FE126B7-46BE-04D0-05DC-CD9000E9E2B4 (p2, c1, k60).
+1764020768: Client auto-3FE126B7-46BE-04D0-05DC-CD9000E9E2B4 disconnected.
+1764020771: New connection from ::1:56054 on port 1883.
+1764020771: New client connected from ::1:56054 as auto-6E904D86-23BB-32F7-BA54-9FB1F7D87132 (p2, c1, k60).
+1764020771: Client auto-6E904D86-23BB-32F7-BA54-9FB1F7D87132 disconnected.
+1764020774: New connection from ::1:50362 on port 1883.
+1764020774: New client connected from ::1:50362 as auto-5C4E393F-7140-5D6B-5D4A-DCB098558A31 (p2, c1, k60).
+1764020774: Client auto-5C4E393F-7140-5D6B-5D4A-DCB098558A31 disconnected.
+1764020777: New connection from ::1:50370 on port 1883.
+1764020777: New client connected from ::1:50370 as auto-87AE9CA2-5C46-22E5-E87E-60B56DEC3222 (p2, c1, k60).
+1764020777: Client auto-87AE9CA2-5C46-22E5-E87E-60B56DEC3222 disconnected.
+1764020781: New connection from ::1:50382 on port 1883.
+1764020781: New client connected from ::1:50382 as auto-F6754CC2-C19E-1C19-DD8C-03E04216282B (p2, c1, k60).
+1764020781: Client auto-F6754CC2-C19E-1C19-DD8C-03E04216282B disconnected.
+1764020784: New connection from ::1:51116 on port 1883.
+1764020784: New client connected from ::1:51116 as auto-0EA68E69-E726-EF41-79E8-BE65FB612D0C (p2, c1, k60).
+1764020784: Client auto-0EA68E69-E726-EF41-79E8-BE65FB612D0C disconnected.
+1764020787: New connection from ::1:51132 on port 1883.
+1764020787: New client connected from ::1:51132 as auto-70260932-B8BD-FE57-9590-21EDD56EE75D (p2, c1, k60).
+1764020787: Client auto-70260932-B8BD-FE57-9590-21EDD56EE75D disconnected.
+1764020790: New connection from ::1:51136 on port 1883.
+1764020790: New client connected from ::1:51136 as auto-4BC70CD6-6834-5AE1-FEEA-4E09CD4FDEBC (p2, c1, k60).
+1764020790: Client auto-4BC70CD6-6834-5AE1-FEEA-4E09CD4FDEBC disconnected.
+1764020793: New connection from ::1:51148 on port 1883.
+1764020793: New client connected from ::1:51148 as auto-6F345382-D423-EE3F-7DD5-4FD8211BD77B (p2, c1, k60).
+1764020793: Client auto-6F345382-D423-EE3F-7DD5-4FD8211BD77B disconnected.
+1764020796: New connection from ::1:53154 on port 1883.
+1764020796: New client connected from ::1:53154 as auto-6F09D9E6-6AD6-1190-B5D6-0EB9CB7AA9F4 (p2, c1, k60).
+1764020796: Client auto-6F09D9E6-6AD6-1190-B5D6-0EB9CB7AA9F4 disconnected.
+1764020799: New connection from ::1:53168 on port 1883.
+1764020799: New client connected from ::1:53168 as auto-3F622D68-5ECD-D43E-3A75-E207EBB1DE0C (p2, c1, k60).
+1764020799: Client auto-3F622D68-5ECD-D43E-3A75-E207EBB1DE0C disconnected.
+1764020802: New connection from ::1:53184 on port 1883.
+1764020802: New client connected from ::1:53184 as auto-8714674A-A03E-3346-A892-7EEF5B451629 (p2, c1, k60).
+1764020802: Client auto-8714674A-A03E-3346-A892-7EEF5B451629 disconnected.
+1764020805: New connection from ::1:40166 on port 1883.
+1764020805: New client connected from ::1:40166 as auto-23EA46D2-70F2-7C36-6A20-8254ED020A8A (p2, c1, k60).
+1764020805: Client auto-23EA46D2-70F2-7C36-6A20-8254ED020A8A disconnected.
+1764020808: New connection from ::1:40168 on port 1883.
+1764020808: New client connected from ::1:40168 as auto-88ABAF84-006F-47D6-633E-E7CF975B8D32 (p2, c1, k60).
+1764020808: Client auto-88ABAF84-006F-47D6-633E-E7CF975B8D32 disconnected.
+1764020811: New connection from ::1:40184 on port 1883.
+1764020811: New client connected from ::1:40184 as auto-46A2ED04-7C67-C66A-4369-54E79959CAE1 (p2, c1, k60).
+1764020811: Client auto-46A2ED04-7C67-C66A-4369-54E79959CAE1 disconnected.
+1764020814: New connection from ::1:59328 on port 1883.
+1764020814: New client connected from ::1:59328 as auto-2DF16FC7-CBAD-5158-BC60-5A8AA7EBDCB6 (p2, c1, k60).
+1764020814: Client auto-2DF16FC7-CBAD-5158-BC60-5A8AA7EBDCB6 disconnected.
+1764020817: New connection from ::1:59330 on port 1883.
+1764020817: New client connected from ::1:59330 as auto-C67FC2B8-525F-A12B-C3B9-08386607752B (p2, c1, k60).
+1764020817: Client auto-C67FC2B8-525F-A12B-C3B9-08386607752B disconnected.
+1764020820: New connection from ::1:59338 on port 1883.
+1764020820: New client connected from ::1:59338 as auto-E9BD1BA6-E378-3515-F8BC-B82C486AFC47 (p2, c1, k60).
+1764020820: Client auto-E9BD1BA6-E378-3515-F8BC-B82C486AFC47 disconnected.
+1764020823: New connection from ::1:59348 on port 1883.
+1764020823: New client connected from ::1:59348 as auto-C31863A8-2FAE-9B0C-3526-99C1FE85F5F3 (p2, c1, k60).
+1764020823: Client auto-C31863A8-2FAE-9B0C-3526-99C1FE85F5F3 disconnected.
+1764020826: New connection from 172.18.0.6:59521 on port 1883.
+1764020826: New client connected from 172.18.0.6:59521 as auto-FB5479AF-A5CA-DEF9-8C85-10552BC4805E (p2, c1, k60).
+1764020826: Client auto-FB5479AF-A5CA-DEF9-8C85-10552BC4805E disconnected.
+1764020826: New connection from ::1:55330 on port 1883.
+1764020826: New client connected from ::1:55330 as auto-156C1968-F335-2DAE-6612-6A3575194797 (p2, c1, k60).
+1764020826: Client auto-156C1968-F335-2DAE-6612-6A3575194797 disconnected.
+1764020829: New connection from ::1:55346 on port 1883.
+1764020829: New client connected from ::1:55346 as auto-017E6647-3405-2B95-9CF4-2DC47FA792A8 (p2, c1, k60).
+1764020829: Client auto-017E6647-3405-2B95-9CF4-2DC47FA792A8 disconnected.
+1764020833: New connection from ::1:55348 on port 1883.
+1764020833: New client connected from ::1:55348 as auto-0340D5A0-00E6-05FB-7A1F-AD1EC571CD3B (p2, c1, k60).
+1764020833: Client auto-0340D5A0-00E6-05FB-7A1F-AD1EC571CD3B disconnected.
+1764020836: New connection from ::1:47464 on port 1883.
+1764020836: New client connected from ::1:47464 as auto-779CE18E-5E40-BA07-75F5-5E8CF711D867 (p2, c1, k60).
+1764020836: Client auto-779CE18E-5E40-BA07-75F5-5E8CF711D867 disconnected.
+1764020839: New connection from ::1:47470 on port 1883.
+1764020839: New client connected from ::1:47470 as auto-F7CA19A4-3FA8-B7A5-95AA-C1A408D6D509 (p2, c1, k60).
+1764020839: Client auto-F7CA19A4-3FA8-B7A5-95AA-C1A408D6D509 disconnected.
+1764020842: New connection from ::1:47486 on port 1883.
+1764020842: New client connected from ::1:47486 as auto-24004E2E-11CB-157E-5FA2-2911B7B0F751 (p2, c1, k60).
+1764020842: Client auto-24004E2E-11CB-157E-5FA2-2911B7B0F751 disconnected.
+1764020845: New connection from ::1:53794 on port 1883.
+1764020845: New client connected from ::1:53794 as auto-54B2EAC4-6097-2F69-B9A3-6CE30FB680B4 (p2, c1, k60).
+1764020845: Client auto-54B2EAC4-6097-2F69-B9A3-6CE30FB680B4 disconnected.
+1764020845: New connection from 172.18.0.6:54475 on port 1883.
+1764020845: New client connected from 172.18.0.6:54475 as auto-B81102FA-1FFA-724D-D39A-311CB6F4CF34 (p2, c1, k60).
+1764020845: Client auto-B81102FA-1FFA-724D-D39A-311CB6F4CF34 disconnected.
+1764020848: New connection from ::1:53806 on port 1883.
+1764020848: New client connected from ::1:53806 as auto-A65D5C37-C87D-68E1-6BE6-0BC02CC13F64 (p2, c1, k60).
+1764020848: Client auto-A65D5C37-C87D-68E1-6BE6-0BC02CC13F64 disconnected.
+1764020851: New connection from ::1:53812 on port 1883.
+1764020851: New client connected from ::1:53812 as auto-12E3DB02-0EC3-960E-20D1-8D0747807373 (p2, c1, k60).
+1764020851: Client auto-12E3DB02-0EC3-960E-20D1-8D0747807373 disconnected.
+1764020854: New connection from ::1:59478 on port 1883.
+1764020854: New client connected from ::1:59478 as auto-B87FCBED-1463-49F1-D08F-39DCA3C4DB22 (p2, c1, k60).
+1764020854: Client auto-B87FCBED-1463-49F1-D08F-39DCA3C4DB22 disconnected.
+1764020857: New connection from ::1:59482 on port 1883.
+1764020857: New client connected from ::1:59482 as auto-BE89DED5-DBA9-1350-2B1A-1669E949233D (p2, c1, k60).
+1764020857: Client auto-BE89DED5-DBA9-1350-2B1A-1669E949233D disconnected.
+1764020860: New connection from ::1:59496 on port 1883.
+1764020860: New client connected from ::1:59496 as auto-7795C365-CF47-83D0-3B42-E97E2889BCD1 (p2, c1, k60).
+1764020860: Client auto-7795C365-CF47-83D0-3B42-E97E2889BCD1 disconnected.
+1764020861: New connection from 172.18.0.6:34911 on port 1883.
+1764020861: New client connected from 172.18.0.6:34911 as auto-96A2475B-711F-284B-5643-31A5F9D25519 (p2, c1, k60).
+1764020861: Client auto-96A2475B-711F-284B-5643-31A5F9D25519 disconnected.
+1764020863: New connection from ::1:59504 on port 1883.
+1764020863: New client connected from ::1:59504 as auto-D7301AEA-2DF9-08F8-B519-0F96279951F9 (p2, c1, k60).
+1764020863: Client auto-D7301AEA-2DF9-08F8-B519-0F96279951F9 disconnected.
+1764020866: New connection from ::1:35630 on port 1883.
+1764020866: New client connected from ::1:35630 as auto-C9D00244-309F-E952-345F-8FEF7801D94C (p2, c1, k60).
+1764020866: Client auto-C9D00244-309F-E952-345F-8FEF7801D94C disconnected.
+1764020869: New connection from ::1:35640 on port 1883.
+1764020869: New client connected from ::1:35640 as auto-E9F1121B-05F5-1203-D5BD-AEF634211D86 (p2, c1, k60).
+1764020869: Client auto-E9F1121B-05F5-1203-D5BD-AEF634211D86 disconnected.
+1764020872: New connection from ::1:35648 on port 1883.
+1764020872: New client connected from ::1:35648 as auto-2384936A-B0C0-DD98-C67A-F043813E4AFA (p2, c1, k60).
+1764020872: Client auto-2384936A-B0C0-DD98-C67A-F043813E4AFA disconnected.
+1764020874: New connection from 172.18.0.6:43353 on port 1883.
+1764020874: New client connected from 172.18.0.6:43353 as auto-17178B2A-907A-B142-98C4-D49CB3BD38C0 (p2, c1, k60).
+1764020874: Client auto-17178B2A-907A-B142-98C4-D49CB3BD38C0 disconnected.
+1764020875: New connection from ::1:36114 on port 1883.
+1764020875: New client connected from ::1:36114 as auto-E5AEBDF3-C8D8-583D-AD40-A16A462086DD (p2, c1, k60).
+1764020875: Client auto-E5AEBDF3-C8D8-583D-AD40-A16A462086DD disconnected.
+1764020878: New connection from ::1:36118 on port 1883.
+1764020878: New client connected from ::1:36118 as auto-5EEFE0C2-F125-F20D-4E6A-A1A611734D79 (p2, c1, k60).
+1764020878: Client auto-5EEFE0C2-F125-F20D-4E6A-A1A611734D79 disconnected.
+1764020881: New connection from ::1:36124 on port 1883.
+1764020881: New client connected from ::1:36124 as auto-B958195B-20F5-2D5F-ED6D-6176A3FFF695 (p2, c1, k60).
+1764020881: Client auto-B958195B-20F5-2D5F-ED6D-6176A3FFF695 disconnected.
+1764020885: New connection from ::1:41342 on port 1883.
+1764020885: New client connected from ::1:41342 as auto-8B8F756C-4368-9B56-08C9-C8500DCB72D8 (p2, c1, k60).
+1764020885: Client auto-8B8F756C-4368-9B56-08C9-C8500DCB72D8 disconnected.
+1764020888: New connection from ::1:41344 on port 1883.
+1764020888: New client connected from ::1:41344 as auto-CFA41C95-E98E-0698-8CE0-491090F6541C (p2, c1, k60).
+1764020888: Client auto-CFA41C95-E98E-0698-8CE0-491090F6541C disconnected.
+1764020891: New connection from ::1:41350 on port 1883.
+1764020891: New client connected from ::1:41350 as auto-7D74A187-AB47-BF66-39F4-83FE021806F7 (p2, c1, k60).
+1764020891: Client auto-7D74A187-AB47-BF66-39F4-83FE021806F7 disconnected.
+1764020891: New connection from 172.18.0.6:47255 on port 1883.
+1764020891: New client connected from 172.18.0.6:47255 as auto-CB1CC25A-2E39-08A7-EB30-016224DAF563 (p2, c1, k60).
+1764020891: Client auto-CB1CC25A-2E39-08A7-EB30-016224DAF563 disconnected.
+1764020894: New connection from ::1:46222 on port 1883.
+1764020894: New client connected from ::1:46222 as auto-17047B58-AD2D-594C-32F4-A58F4AC17E86 (p2, c1, k60).
+1764020894: Client auto-17047B58-AD2D-594C-32F4-A58F4AC17E86 disconnected.
+1764020897: New connection from ::1:46224 on port 1883.
+1764020897: New client connected from ::1:46224 as auto-DBC0F04A-460E-9F79-DAA5-AC904876E835 (p2, c1, k60).
+1764020897: Client auto-DBC0F04A-460E-9F79-DAA5-AC904876E835 disconnected.
+1764020898: New connection from 172.18.0.6:46669 on port 1883.
+1764020898: New client connected from 172.18.0.6:46669 as auto-CE439D87-79C4-4790-4003-7F7FDD62D4F4 (p2, c1, k60).
+1764020898: Client auto-CE439D87-79C4-4790-4003-7F7FDD62D4F4 disconnected.
+1764020900: New connection from ::1:46232 on port 1883.
+1764020900: New client connected from ::1:46232 as auto-72BDC095-EC84-CBBD-1868-98BE402A7CA4 (p2, c1, k60).
+1764020900: Client auto-72BDC095-EC84-CBBD-1868-98BE402A7CA4 disconnected.
+1764020903: New connection from ::1:46234 on port 1883.
+1764020903: New client connected from ::1:46234 as auto-898F7224-18F0-A0BE-2A8F-09AB19C80F87 (p2, c1, k60).
+1764020903: Client auto-898F7224-18F0-A0BE-2A8F-09AB19C80F87 disconnected.
+1764020906: New connection from ::1:34540 on port 1883.
+1764020906: New client connected from ::1:34540 as auto-9AA6B0D6-E712-4FDB-285C-5E1E196D945C (p2, c1, k60).
+1764020906: Client auto-9AA6B0D6-E712-4FDB-285C-5E1E196D945C disconnected.
+1764020909: New connection from ::1:34552 on port 1883.
+1764020909: New client connected from ::1:34552 as auto-CDAC9F69-6AF5-E658-ED34-54F0979E6758 (p2, c1, k60).
+1764020909: Client auto-CDAC9F69-6AF5-E658-ED34-54F0979E6758 disconnected.
+1764020910: Client manager closed its connection.
+1764020912: New connection from ::1:34568 on port 1883.
+1764020912: New client connected from ::1:34568 as auto-0CCDB1C2-CCD3-5A95-2F86-2FE84D2BA0DC (p2, c1, k60).
+1764020912: Client auto-0CCDB1C2-CCD3-5A95-2F86-2FE84D2BA0DC disconnected.
+1764020915: New connection from ::1:40500 on port 1883.
+1764020915: New client connected from ::1:40500 as auto-D877EF8C-5F6D-8C42-1419-08E2EC62C245 (p2, c1, k60).
+1764020915: Client auto-D877EF8C-5F6D-8C42-1419-08E2EC62C245 disconnected.
+1764020918: New connection from ::1:40510 on port 1883.
+1764020918: New client connected from ::1:40510 as auto-12BB9B2E-F62E-7930-6A0B-1C86320596D5 (p2, c1, k60).
+1764020918: Client auto-12BB9B2E-F62E-7930-6A0B-1C86320596D5 disconnected.
+1764020920: Client led-subscriber closed its connection.
+1764020920: Client station3 closed its connection.
+1764020920: Client station2 closed its connection.
+1764020920: Client station1 closed its connection.
+1764020921: mosquitto version 2.0.22 terminating
+1764020921: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764021209: mosquitto version 2.0.22 starting
+1764021209: Config loaded from /mosquitto/config/mosquitto.conf.
+1764021209: Opening ipv4 listen socket on port 1883.
+1764021209: Opening ipv6 listen socket on port 1883.
+1764021209: Opening websockets listen socket on port 9001.
+1764021209: mosquitto version 2.0.22 running
+1764021212: New connection from ::1:47894 on port 1883.
+1764021212: New client connected from ::1:47894 as auto-A60EFEC7-2E1A-F8BD-8319-6AF76F3B846A (p2, c1, k60).
+1764021212: Client auto-A60EFEC7-2E1A-F8BD-8319-6AF76F3B846A disconnected.
+1764021213: New connection from 172.18.0.3:36557 on port 1883.
+1764021213: New client connected from 172.18.0.3:36557 as station1 (p2, c1, k60).
+1764021213: New connection from 172.18.0.5:40641 on port 1883.
+1764021213: New client connected from 172.18.0.5:40641 as station3 (p2, c1, k60).
+1764021213: New connection from 172.18.0.4:39601 on port 1883.
+1764021213: New client connected from 172.18.0.4:39601 as led-subscriber (p2, c1, k60).
+1764021213: New connection from 172.18.0.6:35997 on port 1883.
+1764021213: New client connected from 172.18.0.6:35997 as station2 (p2, c1, k60).
+1764021214: New connection from 172.18.0.7:47507 on port 1883.
+1764021214: New client connected from 172.18.0.7:47507 as manager (p2, c1, k60).
+1764021215: New connection from ::1:48558 on port 1883.
+1764021215: New client connected from ::1:48558 as auto-4905320A-9391-1020-D06A-4DA1780D204E (p2, c1, k60).
+1764021215: Client auto-4905320A-9391-1020-D06A-4DA1780D204E disconnected.
+1764021218: New connection from ::1:48568 on port 1883.
+1764021218: New client connected from ::1:48568 as auto-20954E29-B1E4-BCC5-8657-C58D4BB3D6D5 (p2, c1, k60).
+1764021218: Client auto-20954E29-B1E4-BCC5-8657-C58D4BB3D6D5 disconnected.
+1764021221: New connection from ::1:48576 on port 1883.
+1764021221: New client connected from ::1:48576 as auto-9B7709FB-4824-C7A9-0105-6EBC50C661FD (p2, c1, k60).
+1764021221: Client auto-9B7709FB-4824-C7A9-0105-6EBC50C661FD disconnected.
+1764021224: New connection from ::1:47550 on port 1883.
+1764021224: New client connected from ::1:47550 as auto-514B58B9-4876-B43D-B440-A7C90D0464F9 (p2, c1, k60).
+1764021224: Client auto-514B58B9-4876-B43D-B440-A7C90D0464F9 disconnected.
+1764021227: New connection from ::1:47552 on port 1883.
+1764021227: New client connected from ::1:47552 as auto-6AB71CF9-2ADB-DC96-32AB-FCD3E98AA634 (p2, c1, k60).
+1764021227: Client auto-6AB71CF9-2ADB-DC96-32AB-FCD3E98AA634 disconnected.
+1764021230: New connection from ::1:47568 on port 1883.
+1764021230: New client connected from ::1:47568 as auto-88A68EFE-11B5-67F8-6B0E-660FCD1FCDE8 (p2, c1, k60).
+1764021230: Client auto-88A68EFE-11B5-67F8-6B0E-660FCD1FCDE8 disconnected.
+1764021233: New connection from ::1:47584 on port 1883.
+1764021233: New client connected from ::1:47584 as auto-579C81CC-1B71-6C4E-43C2-5DCA817FA9AF (p2, c1, k60).
+1764021233: Client auto-579C81CC-1B71-6C4E-43C2-5DCA817FA9AF disconnected.
+1764021236: New connection from ::1:59580 on port 1883.
+1764021236: New client connected from ::1:59580 as auto-9519892F-E7A5-EEF8-330B-BB010A8D9199 (p2, c1, k60).
+1764021236: Client auto-9519892F-E7A5-EEF8-330B-BB010A8D9199 disconnected.
+1764021239: New connection from ::1:59582 on port 1883.
+1764021239: New client connected from ::1:59582 as auto-DC46BDD9-7E0F-30A2-2448-C15F766912FC (p2, c1, k60).
+1764021239: Client auto-DC46BDD9-7E0F-30A2-2448-C15F766912FC disconnected.
+1764021240: Client manager closed its connection.
+1764021243: New connection from ::1:59598 on port 1883.
+1764021243: New client connected from ::1:59598 as auto-AB633755-415D-A9E1-1640-19801224468A (p2, c1, k60).
+1764021243: Client auto-AB633755-415D-A9E1-1640-19801224468A disconnected.
+1764021246: New connection from ::1:57004 on port 1883.
+1764021246: New client connected from ::1:57004 as auto-33383882-D1E4-477F-13E3-839D8C9F97B2 (p2, c1, k60).
+1764021246: Client auto-33383882-D1E4-477F-13E3-839D8C9F97B2 disconnected.
+1764021249: New connection from ::1:57010 on port 1883.
+1764021249: New client connected from ::1:57010 as auto-B78BA2BF-7147-8A41-3C69-6B5C0E0C4B4A (p2, c1, k60).
+1764021249: Client auto-B78BA2BF-7147-8A41-3C69-6B5C0E0C4B4A disconnected.
+1764021249: Client station1 closed its connection.
+1764021249: Client station3 closed its connection.
+1764021249: Client led-subscriber closed its connection.
+1764021249: Client station2 closed its connection.
+1764021251: mosquitto version 2.0.22 terminating
+1764021251: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764021326: mosquitto version 2.0.22 starting
+1764021326: Config loaded from /mosquitto/config/mosquitto.conf.
+1764021326: Opening ipv4 listen socket on port 1883.
+1764021326: Opening ipv6 listen socket on port 1883.
+1764021326: Opening websockets listen socket on port 9001.
+1764021326: mosquitto version 2.0.22 running
+1764021329: New connection from ::1:42180 on port 1883.
+1764021329: New client connected from ::1:42180 as auto-19121486-C458-E534-2916-3836A93391F8 (p2, c1, k60).
+1764021329: Client auto-19121486-C458-E534-2916-3836A93391F8 disconnected.
+1764021330: New connection from 172.18.0.3:56733 on port 1883.
+1764021330: New client connected from 172.18.0.3:56733 as led-subscriber (p2, c1, k60).
+1764021330: New connection from 172.18.0.6:41353 on port 1883.
+1764021330: New client connected from 172.18.0.6:41353 as station1 (p2, c1, k60).
+1764021330: New connection from 172.18.0.4:54023 on port 1883.
+1764021330: New connection from 172.18.0.5:38021 on port 1883.
+1764021330: New client connected from 172.18.0.4:54023 as station3 (p2, c1, k60).
+1764021330: New client connected from 172.18.0.5:38021 as station2 (p2, c1, k60).
+1764021331: New connection from 172.18.0.7:54507 on port 1883.
+1764021331: New client connected from 172.18.0.7:54507 as manager (p2, c1, k60).
+1764021332: New connection from ::1:42194 on port 1883.
+1764021332: New client connected from ::1:42194 as auto-D5F0C0B7-875E-A564-7652-637C004A4927 (p2, c1, k60).
+1764021332: Client auto-D5F0C0B7-875E-A564-7652-637C004A4927 disconnected.
+1764021335: New connection from ::1:59628 on port 1883.
+1764021335: New client connected from ::1:59628 as auto-35F04A26-8A47-8AA1-90E5-9B81445DACF6 (p2, c1, k60).
+1764021335: Client auto-35F04A26-8A47-8AA1-90E5-9B81445DACF6 disconnected.
+1764021338: New connection from ::1:59644 on port 1883.
+1764021338: New client connected from ::1:59644 as auto-115F9104-65C9-4D68-DBA4-0CBC82A8FAAE (p2, c1, k60).
+1764021338: Client auto-115F9104-65C9-4D68-DBA4-0CBC82A8FAAE disconnected.
+1764021341: New connection from ::1:59658 on port 1883.
+1764021341: New client connected from ::1:59658 as auto-9DC917E4-2584-E6E6-1210-DA6EBA65C5EF (p2, c1, k60).
+1764021341: Client auto-9DC917E4-2584-E6E6-1210-DA6EBA65C5EF disconnected.
+1764021344: New connection from ::1:41062 on port 1883.
+1764021344: New client connected from ::1:41062 as auto-0E372407-61F0-2041-96EB-7854B7FBB0A3 (p2, c1, k60).
+1764021344: Client auto-0E372407-61F0-2041-96EB-7854B7FBB0A3 disconnected.
+1764021347: New connection from ::1:41076 on port 1883.
+1764021347: New client connected from ::1:41076 as auto-D42DEB85-6884-ED90-6900-411E4299AE14 (p2, c1, k60).
+1764021347: Client auto-D42DEB85-6884-ED90-6900-411E4299AE14 disconnected.
+1764021349: Client manager closed its connection.
+1764021350: New connection from ::1:41080 on port 1883.
+1764021350: New client connected from ::1:41080 as auto-4A4BAFD2-DC8D-DB03-B362-7D9098FEDA53 (p2, c1, k60).
+1764021350: Client auto-4A4BAFD2-DC8D-DB03-B362-7D9098FEDA53 disconnected.
+1764021354: New connection from ::1:60528 on port 1883.
+1764021354: New client connected from ::1:60528 as auto-D678E2C9-90C9-CA8E-B79D-491171B4E396 (p2, c1, k60).
+1764021354: Client auto-D678E2C9-90C9-CA8E-B79D-491171B4E396 disconnected.
+1764021394: mosquitto version 2.0.22 starting
+1764021394: Config loaded from /mosquitto/config/mosquitto.conf.
+1764021394: Opening ipv4 listen socket on port 1883.
+1764021394: Opening ipv6 listen socket on port 1883.
+1764021394: Opening websockets listen socket on port 9001.
+1764021394: mosquitto version 2.0.22 running
+1764021397: New connection from ::1:53408 on port 1883.
+1764021397: New client connected from ::1:53408 as auto-5072A788-7591-DAA2-3E00-1A6C19A3BABA (p2, c1, k60).
+1764021397: Client auto-5072A788-7591-DAA2-3E00-1A6C19A3BABA disconnected.
+1764021397: New connection from 172.18.0.3:48073 on port 1883.
+1764021397: New client connected from 172.18.0.3:48073 as station1 (p2, c1, k60).
+1764021398: New connection from 172.18.0.4:35147 on port 1883.
+1764021398: New client connected from 172.18.0.4:35147 as station3 (p2, c1, k60).
+1764021398: New connection from 172.18.0.5:34435 on port 1883.
+1764021398: New client connected from 172.18.0.5:34435 as station2 (p2, c1, k60).
+1764021398: New connection from 172.18.0.7:33327 on port 1883.
+1764021398: New client connected from 172.18.0.7:33327 as led-subscriber (p2, c1, k60).
+1764021398: New connection from 172.18.0.6:55557 on port 1883.
+1764021398: New client connected from 172.18.0.6:55557 as manager (p2, c1, k60).
+1764021400: New connection from ::1:53418 on port 1883.
+1764021400: New client connected from ::1:53418 as auto-B77653DC-573F-C1D9-8BD3-67D697406930 (p2, c1, k60).
+1764021400: Client auto-B77653DC-573F-C1D9-8BD3-67D697406930 disconnected.
+1764021403: New connection from ::1:53422 on port 1883.
+1764021403: New client connected from ::1:53422 as auto-E07A2423-0A37-B6E3-BDA5-15ED86140D26 (p2, c1, k60).
+1764021403: Client auto-E07A2423-0A37-B6E3-BDA5-15ED86140D26 disconnected.
+1764021406: New connection from ::1:45964 on port 1883.
+1764021406: New client connected from ::1:45964 as auto-528876E2-E341-0D8E-98CA-BD21A40BD60B (p2, c1, k60).
+1764021406: Client auto-528876E2-E341-0D8E-98CA-BD21A40BD60B disconnected.
+1764021409: New connection from ::1:45970 on port 1883.
+1764021409: New client connected from ::1:45970 as auto-EC340AC1-0FB9-EBE9-15F0-B6E179EE17AA (p2, c1, k60).
+1764021409: Client auto-EC340AC1-0FB9-EBE9-15F0-B6E179EE17AA disconnected.
+1764021412: New connection from ::1:45974 on port 1883.
+1764021412: New client connected from ::1:45974 as auto-32A8D64D-93F2-8A2B-3B23-D798FB9B5A70 (p2, c1, k60).
+1764021412: Client auto-32A8D64D-93F2-8A2B-3B23-D798FB9B5A70 disconnected.
+1764021415: New connection from ::1:48222 on port 1883.
+1764021415: New client connected from ::1:48222 as auto-C0E307DD-23A2-9B4E-3AE2-B42725CF3BAC (p2, c1, k60).
+1764021415: Client auto-C0E307DD-23A2-9B4E-3AE2-B42725CF3BAC disconnected.
+1764021418: New connection from ::1:48238 on port 1883.
+1764021418: New client connected from ::1:48238 as auto-6CA8ABB9-E5A4-1102-07A0-B8A73EB70AB4 (p2, c1, k60).
+1764021418: Client auto-6CA8ABB9-E5A4-1102-07A0-B8A73EB70AB4 disconnected.
+1764021421: New connection from ::1:48240 on port 1883.
+1764021421: New client connected from ::1:48240 as auto-86E42064-E977-39F6-4C0A-6D844AF0835A (p2, c1, k60).
+1764021421: Client auto-86E42064-E977-39F6-4C0A-6D844AF0835A disconnected.
+1764021424: New connection from ::1:35666 on port 1883.
+1764021424: New client connected from ::1:35666 as auto-F5CF3430-19B0-AB3D-6C5B-831553701277 (p2, c1, k60).
+1764021424: Client auto-F5CF3430-19B0-AB3D-6C5B-831553701277 disconnected.
+1764021427: New connection from ::1:35680 on port 1883.
+1764021427: New client connected from ::1:35680 as auto-297553DE-F86F-BE3D-719A-6002473E574C (p2, c1, k60).
+1764021427: Client auto-297553DE-F86F-BE3D-719A-6002473E574C disconnected.
+1764021430: New connection from ::1:35694 on port 1883.
+1764021430: New client connected from ::1:35694 as auto-5E2D2C20-257B-276C-B890-142AB6B09F18 (p2, c1, k60).
+1764021430: Client auto-5E2D2C20-257B-276C-B890-142AB6B09F18 disconnected.
+1764021433: New connection from ::1:35696 on port 1883.
+1764021433: New client connected from ::1:35696 as auto-8926CC4B-87A4-6720-0286-AD121F133149 (p2, c1, k60).
+1764021433: Client auto-8926CC4B-87A4-6720-0286-AD121F133149 disconnected.
+1764021434: New connection from 172.18.0.6:47091 on port 1883.
+1764021434: New client connected from 172.18.0.6:47091 as auto-29FCF97C-4584-FD8C-9B32-EBDA67AAFC15 (p2, c1, k60).
+1764021434: Client auto-29FCF97C-4584-FD8C-9B32-EBDA67AAFC15 disconnected.
+1764021436: New connection from ::1:50498 on port 1883.
+1764021436: New client connected from ::1:50498 as auto-A4717EA5-5896-E58B-5DB6-425C848CB177 (p2, c1, k60).
+1764021436: Client auto-A4717EA5-5896-E58B-5DB6-425C848CB177 disconnected.
+1764021439: New connection from ::1:50504 on port 1883.
+1764021439: New client connected from ::1:50504 as auto-DB95A7FB-45C1-998E-8F72-84E9B0286685 (p2, c1, k60).
+1764021439: Client auto-DB95A7FB-45C1-998E-8F72-84E9B0286685 disconnected.
+1764021441: New connection from 172.18.0.6:33631 on port 1883.
+1764021441: New client connected from 172.18.0.6:33631 as auto-36A9BF1E-282E-BC35-153C-AFAF9E33687D (p2, c1, k60).
+1764021441: Client auto-36A9BF1E-282E-BC35-153C-AFAF9E33687D disconnected.
+1764021442: New connection from ::1:50512 on port 1883.
+1764021442: New client connected from ::1:50512 as auto-59BD3DFC-4DBA-4C0D-C574-C8AD8C775892 (p2, c1, k60).
+1764021442: Client auto-59BD3DFC-4DBA-4C0D-C574-C8AD8C775892 disconnected.
+1764021446: New connection from ::1:44482 on port 1883.
+1764021446: New client connected from ::1:44482 as auto-7B3EF7FE-DF75-D782-73AD-1D54551CB8EB (p2, c1, k60).
+1764021446: Client auto-7B3EF7FE-DF75-D782-73AD-1D54551CB8EB disconnected.
+1764021449: New connection from ::1:44496 on port 1883.
+1764021449: New client connected from ::1:44496 as auto-47E3595F-3B55-B186-38C5-5CC3429133BD (p2, c1, k60).
+1764021449: Client auto-47E3595F-3B55-B186-38C5-5CC3429133BD disconnected.
+1764021452: New connection from ::1:44498 on port 1883.
+1764021452: New client connected from ::1:44498 as auto-414BA826-7311-F48D-C568-16CE4C645AA0 (p2, c1, k60).
+1764021452: Client auto-414BA826-7311-F48D-C568-16CE4C645AA0 disconnected.
+1764021455: New connection from ::1:47564 on port 1883.
+1764021455: New client connected from ::1:47564 as auto-7044B6E7-62E4-667B-8737-619ACE0F4AF2 (p2, c1, k60).
+1764021455: Client auto-7044B6E7-62E4-667B-8737-619ACE0F4AF2 disconnected.
+1764021458: New connection from ::1:47572 on port 1883.
+1764021458: New client connected from ::1:47572 as auto-28F6F316-3E7D-EDEA-FD20-9AB0EA7C36FD (p2, c1, k60).
+1764021458: Client auto-28F6F316-3E7D-EDEA-FD20-9AB0EA7C36FD disconnected.
+1764021458: Client manager closed its connection.
+1764021461: New connection from ::1:47576 on port 1883.
+1764021461: New client connected from ::1:47576 as auto-92E18F96-895D-1DBA-4F1B-609A87F53B44 (p2, c1, k60).
+1764021461: Client auto-92E18F96-895D-1DBA-4F1B-609A87F53B44 disconnected.
+1764021464: New connection from ::1:39226 on port 1883.
+1764021464: New client connected from ::1:39226 as auto-18C14771-5FC5-3CD6-9B4E-E2784C54318E (p2, c1, k60).
+1764021464: Client auto-18C14771-5FC5-3CD6-9B4E-E2784C54318E disconnected.
+1764021467: New connection from ::1:39242 on port 1883.
+1764021467: New client connected from ::1:39242 as auto-C8EF18E2-7917-6B05-578A-8EA29BB6F190 (p2, c1, k60).
+1764021467: Client auto-C8EF18E2-7917-6B05-578A-8EA29BB6F190 disconnected.
+1764021468: Client station1 closed its connection.
+1764021468: Client station2 closed its connection.
+1764021468: Client led-subscriber closed its connection.
+1764021468: Client station3 closed its connection.
+1764021469: mosquitto version 2.0.22 terminating
+1764021469: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764021647: mosquitto version 2.0.22 starting
+1764021647: Config loaded from /mosquitto/config/mosquitto.conf.
+1764021647: Opening ipv4 listen socket on port 1883.
+1764021647: Opening ipv6 listen socket on port 1883.
+1764021647: Opening websockets listen socket on port 9001.
+1764021647: mosquitto version 2.0.22 running
+1764021650: New connection from ::1:37992 on port 1883.
+1764021650: New client connected from ::1:37992 as auto-311EB468-BF07-984E-ED64-FADE204A60D7 (p2, c1, k60).
+1764021650: Client auto-311EB468-BF07-984E-ED64-FADE204A60D7 disconnected.
+1764021651: New connection from 172.18.0.3:44855 on port 1883.
+1764021651: New client connected from 172.18.0.3:44855 as led-subscriber (p2, c1, k60).
+1764021651: New connection from 172.18.0.4:34199 on port 1883.
+1764021651: New client connected from 172.18.0.4:34199 as station1 (p2, c1, k60).
+1764021651: New connection from 172.18.0.6:52471 on port 1883.
+1764021651: New client connected from 172.18.0.6:52471 as station2 (p2, c1, k60).
+1764021651: New connection from 172.18.0.5:40725 on port 1883.
+1764021651: New client connected from 172.18.0.5:40725 as station3 (p2, c1, k60).
+1764021651: New connection from 172.18.0.7:48417 on port 1883.
+1764021651: New client connected from 172.18.0.7:48417 as manager (p2, c1, k60).
+1764021653: New connection from ::1:38002 on port 1883.
+1764021653: New client connected from ::1:38002 as auto-A72F0AFF-D4A9-F588-A29C-4EBC2D460CA8 (p2, c1, k60).
+1764021653: Client auto-A72F0AFF-D4A9-F588-A29C-4EBC2D460CA8 disconnected.
+1764021656: New connection from ::1:46902 on port 1883.
+1764021656: New client connected from ::1:46902 as auto-23D953DE-ED04-37A2-9E8C-C4D415654930 (p2, c1, k60).
+1764021656: Client auto-23D953DE-ED04-37A2-9E8C-C4D415654930 disconnected.
+1764021659: New connection from ::1:46904 on port 1883.
+1764021659: New client connected from ::1:46904 as auto-E552CA85-2E5F-B8F7-BE49-8C64EC1C889D (p2, c1, k60).
+1764021659: Client auto-E552CA85-2E5F-B8F7-BE49-8C64EC1C889D disconnected.
+1764021662: New connection from ::1:46906 on port 1883.
+1764021662: New client connected from ::1:46906 as auto-20C760F4-427F-A86E-002B-8474596515FE (p2, c1, k60).
+1764021662: Client auto-20C760F4-427F-A86E-002B-8474596515FE disconnected.
+1764021665: New connection from ::1:53032 on port 1883.
+1764021665: New client connected from ::1:53032 as auto-84799DB4-9DF1-0314-CFB4-6EB31A743DCB (p2, c1, k60).
+1764021665: Client auto-84799DB4-9DF1-0314-CFB4-6EB31A743DCB disconnected.
+1764021668: New connection from ::1:53034 on port 1883.
+1764021668: New client connected from ::1:53034 as auto-BA74AF84-BE52-D75A-D5B5-B686663F0A1E (p2, c1, k60).
+1764021668: Client auto-BA74AF84-BE52-D75A-D5B5-B686663F0A1E disconnected.
+1764021671: New connection from ::1:53036 on port 1883.
+1764021671: New client connected from ::1:53036 as auto-E0EECECE-6F9C-0985-2B0F-4BC4C17D5EB3 (p2, c1, k60).
+1764021671: Client auto-E0EECECE-6F9C-0985-2B0F-4BC4C17D5EB3 disconnected.
+1764021674: New connection from ::1:57382 on port 1883.
+1764021674: New client connected from ::1:57382 as auto-937E230D-B648-B362-1096-2E4015CFE594 (p2, c1, k60).
+1764021674: Client auto-937E230D-B648-B362-1096-2E4015CFE594 disconnected.
+1764021677: New connection from ::1:57384 on port 1883.
+1764021677: New client connected from ::1:57384 as auto-6658AC72-9BD3-58A8-0B46-4D07CF9AADE5 (p2, c1, k60).
+1764021677: Client auto-6658AC72-9BD3-58A8-0B46-4D07CF9AADE5 disconnected.
+1764021680: New connection from ::1:57388 on port 1883.
+1764021680: New client connected from ::1:57388 as auto-CDE58534-83D5-D3ED-FA09-F9D1AEDFF503 (p2, c1, k60).
+1764021680: Client auto-CDE58534-83D5-D3ED-FA09-F9D1AEDFF503 disconnected.
+1764021683: New connection from ::1:57396 on port 1883.
+1764021683: New client connected from ::1:57396 as auto-CE246A13-C1A6-9328-1E2E-1F0AC9681489 (p2, c1, k60).
+1764021683: Client auto-CE246A13-C1A6-9328-1E2E-1F0AC9681489 disconnected.
+1764021686: New connection from ::1:54842 on port 1883.
+1764021686: New client connected from ::1:54842 as auto-92C81AC0-4CCD-E232-8A12-B9685E40A162 (p2, c1, k60).
+1764021686: Client auto-92C81AC0-4CCD-E232-8A12-B9685E40A162 disconnected.
+1764021690: New connection from ::1:54844 on port 1883.
+1764021690: New client connected from ::1:54844 as auto-ADEEF369-D4CF-BB2E-67EC-8374FAE4910F (p2, c1, k60).
+1764021690: Client auto-ADEEF369-D4CF-BB2E-67EC-8374FAE4910F disconnected.
+1764021693: New connection from ::1:54856 on port 1883.
+1764021693: New client connected from ::1:54856 as auto-B1E28B74-B8DE-928F-E046-EB8A242EBC23 (p2, c1, k60).
+1764021693: Client auto-B1E28B74-B8DE-928F-E046-EB8A242EBC23 disconnected.
+1764021696: New connection from ::1:55630 on port 1883.
+1764021696: New client connected from ::1:55630 as auto-AEB30B52-42EC-8C61-7A61-683F82AE718C (p2, c1, k60).
+1764021696: Client auto-AEB30B52-42EC-8C61-7A61-683F82AE718C disconnected.
+1764021699: New connection from ::1:55636 on port 1883.
+1764021699: New client connected from ::1:55636 as auto-3058AEA4-2652-778A-6E3F-D6BFD5504254 (p2, c1, k60).
+1764021699: Client auto-3058AEA4-2652-778A-6E3F-D6BFD5504254 disconnected.
+1764021702: New connection from ::1:55646 on port 1883.
+1764021702: New client connected from ::1:55646 as auto-280A9087-3E3F-8068-CBEA-C43FB6AE4CE5 (p2, c1, k60).
+1764021702: Client auto-280A9087-3E3F-8068-CBEA-C43FB6AE4CE5 disconnected.
+1764021705: New connection from ::1:43930 on port 1883.
+1764021705: New client connected from ::1:43930 as auto-4D7CDF50-8E9D-AE7D-B388-162CA3C019C7 (p2, c1, k60).
+1764021705: Client auto-4D7CDF50-8E9D-AE7D-B388-162CA3C019C7 disconnected.
+1764021708: New connection from ::1:43940 on port 1883.
+1764021708: New client connected from ::1:43940 as auto-EEB832A6-B6CF-5CB8-0642-0F3ABE4C66A9 (p2, c1, k60).
+1764021708: Client auto-EEB832A6-B6CF-5CB8-0642-0F3ABE4C66A9 disconnected.
+1764021711: New connection from ::1:43948 on port 1883.
+1764021711: New client connected from ::1:43948 as auto-370CB6D5-6077-48F3-48BE-F46CBA8A78A6 (p2, c1, k60).
+1764021711: Client auto-370CB6D5-6077-48F3-48BE-F46CBA8A78A6 disconnected.
+1764021714: New connection from ::1:52352 on port 1883.
+1764021714: New client connected from ::1:52352 as auto-97946169-0AE5-82CD-9BC8-7C7491E1F69D (p2, c1, k60).
+1764021714: Client auto-97946169-0AE5-82CD-9BC8-7C7491E1F69D disconnected.
+1764021717: New connection from ::1:52356 on port 1883.
+1764021717: New client connected from ::1:52356 as auto-19247E9C-9B2E-F0BA-7266-7BAB29D76DE5 (p2, c1, k60).
+1764021717: Client auto-19247E9C-9B2E-F0BA-7266-7BAB29D76DE5 disconnected.
+1764021720: New connection from ::1:52362 on port 1883.
+1764021720: New client connected from ::1:52362 as auto-298E16D3-D87B-B7F2-CFAC-70A5265DA51C (p2, c1, k60).
+1764021720: Client auto-298E16D3-D87B-B7F2-CFAC-70A5265DA51C disconnected.
+1764021721: New connection from 172.18.0.7:39125 on port 1883.
+1764021721: New client connected from 172.18.0.7:39125 as auto-1DCE28AC-DD42-60D7-E9D0-20E37375DC1E (p2, c1, k60).
+1764021721: Client auto-1DCE28AC-DD42-60D7-E9D0-20E37375DC1E disconnected.
+1764021723: New connection from ::1:52364 on port 1883.
+1764021723: New client connected from ::1:52364 as auto-4CC5087A-C26D-F28D-9D69-5ACA919F51D1 (p2, c1, k60).
+1764021723: Client auto-4CC5087A-C26D-F28D-9D69-5ACA919F51D1 disconnected.
+1764021726: New connection from ::1:55152 on port 1883.
+1764021726: New client connected from ::1:55152 as auto-E0842DA0-38D0-213D-2E04-CF68D663172F (p2, c1, k60).
+1764021726: Client auto-E0842DA0-38D0-213D-2E04-CF68D663172F disconnected.
+1764021729: New connection from ::1:55158 on port 1883.
+1764021729: New client connected from ::1:55158 as auto-0E4572AC-9054-D04A-CE03-F4503064E3E4 (p2, c1, k60).
+1764021729: Client auto-0E4572AC-9054-D04A-CE03-F4503064E3E4 disconnected.
+1764021732: New connection from ::1:55160 on port 1883.
+1764021732: New client connected from ::1:55160 as auto-7B0B205C-7050-DFDF-FBBB-18BA0405D795 (p2, c1, k60).
+1764021732: Client auto-7B0B205C-7050-DFDF-FBBB-18BA0405D795 disconnected.
+1764021735: New connection from ::1:48422 on port 1883.
+1764021735: New client connected from ::1:48422 as auto-01E9124C-E92F-997E-6888-2A7A564220C9 (p2, c1, k60).
+1764021735: Client auto-01E9124C-E92F-997E-6888-2A7A564220C9 disconnected.
+1764021738: New connection from ::1:48428 on port 1883.
+1764021738: New client connected from ::1:48428 as auto-45745E6C-7B48-D391-60B4-F932D4254FA1 (p2, c1, k60).
+1764021738: Client auto-45745E6C-7B48-D391-60B4-F932D4254FA1 disconnected.
+1764021741: New connection from ::1:48436 on port 1883.
+1764021741: New client connected from ::1:48436 as auto-0C57ECC4-40E3-9BEA-E7ED-0BE4F46D5779 (p2, c1, k60).
+1764021741: Client auto-0C57ECC4-40E3-9BEA-E7ED-0BE4F46D5779 disconnected.
+1764021745: New connection from ::1:35068 on port 1883.
+1764021745: New client connected from ::1:35068 as auto-35E5EB0A-1D5D-EEE8-452A-864891A7D451 (p2, c1, k60).
+1764021745: Client auto-35E5EB0A-1D5D-EEE8-452A-864891A7D451 disconnected.
+1764021746: New connection from 172.18.0.7:46375 on port 1883.
+1764021746: New client connected from 172.18.0.7:46375 as auto-9CDCAB38-2A75-7947-098E-37F9B8370476 (p2, c1, k60).
+1764021746: Client auto-9CDCAB38-2A75-7947-098E-37F9B8370476 disconnected.
+1764021748: New connection from ::1:35070 on port 1883.
+1764021748: New client connected from ::1:35070 as auto-53F465F8-9D09-AEB5-EAB9-2693AA96D5F6 (p2, c1, k60).
+1764021748: Client auto-53F465F8-9D09-AEB5-EAB9-2693AA96D5F6 disconnected.
+1764021751: New connection from ::1:35082 on port 1883.
+1764021751: New client connected from ::1:35082 as auto-AA9E4A25-8ADD-F521-65E8-5C7C95755BCD (p2, c1, k60).
+1764021751: Client auto-AA9E4A25-8ADD-F521-65E8-5C7C95755BCD disconnected.
+1764021754: New connection from ::1:43224 on port 1883.
+1764021754: New client connected from ::1:43224 as auto-23D243AC-AD7D-5657-8A5A-39E16ABF2538 (p2, c1, k60).
+1764021754: Client auto-23D243AC-AD7D-5657-8A5A-39E16ABF2538 disconnected.
+1764021757: New connection from ::1:43228 on port 1883.
+1764021757: New client connected from ::1:43228 as auto-164B872E-17C0-A1E4-E313-94B319FB52A0 (p2, c1, k60).
+1764021757: Client auto-164B872E-17C0-A1E4-E313-94B319FB52A0 disconnected.
+1764021760: New connection from ::1:43240 on port 1883.
+1764021760: New client connected from ::1:43240 as auto-4C91FB01-52CA-1CAA-F3A4-2E6D7F850209 (p2, c1, k60).
+1764021760: Client auto-4C91FB01-52CA-1CAA-F3A4-2E6D7F850209 disconnected.
+1764021763: New connection from ::1:43244 on port 1883.
+1764021763: New client connected from ::1:43244 as auto-3E59DCD2-4B3A-0AA5-5058-D7363A311318 (p2, c1, k60).
+1764021763: Client auto-3E59DCD2-4B3A-0AA5-5058-D7363A311318 disconnected.
+1764021765: New connection from 172.18.0.7:45489 on port 1883.
+1764021765: New client connected from 172.18.0.7:45489 as auto-3772CDD8-FA69-8509-AA51-E6F8E7B4DD07 (p2, c1, k60).
+1764021765: Client auto-3772CDD8-FA69-8509-AA51-E6F8E7B4DD07 disconnected.
+1764021766: New connection from ::1:40354 on port 1883.
+1764021766: New client connected from ::1:40354 as auto-E89D0D4B-8B52-BB9B-63E9-C6F7BEDF9F19 (p2, c1, k60).
+1764021766: Client auto-E89D0D4B-8B52-BB9B-63E9-C6F7BEDF9F19 disconnected.
+1764021769: New connection from ::1:40370 on port 1883.
+1764021769: New client connected from ::1:40370 as auto-27A7F2A3-5A9D-4B70-F381-4740DCF4CDD4 (p2, c1, k60).
+1764021769: Client auto-27A7F2A3-5A9D-4B70-F381-4740DCF4CDD4 disconnected.
+1764021770: New connection from 172.18.0.7:52005 on port 1883.
+1764021770: New client connected from 172.18.0.7:52005 as auto-0D03EFCC-FBCF-5C95-6D71-2C326CF7DD61 (p2, c1, k60).
+1764021770: Client auto-0D03EFCC-FBCF-5C95-6D71-2C326CF7DD61 disconnected.
+1764021771: New connection from 172.18.0.7:54021 on port 1883.
+1764021771: New client connected from 172.18.0.7:54021 as auto-61249348-45D6-42BD-ACD2-18393183FD7C (p2, c1, k60).
+1764021771: Client auto-61249348-45D6-42BD-ACD2-18393183FD7C disconnected.
+1764021772: New connection from ::1:40374 on port 1883.
+1764021772: New client connected from ::1:40374 as auto-4B4E92EF-1096-D5C9-3887-4577F797477E (p2, c1, k60).
+1764021772: Client auto-4B4E92EF-1096-D5C9-3887-4577F797477E disconnected.
+1764021772: New connection from 172.18.0.7:59777 on port 1883.
+1764021772: New client connected from 172.18.0.7:59777 as auto-769CA729-6E1D-DE2C-8D2E-D88272E2C4FE (p2, c1, k60).
+1764021772: Client auto-769CA729-6E1D-DE2C-8D2E-D88272E2C4FE disconnected.
+1764021773: New connection from 172.18.0.7:42629 on port 1883.
+1764021773: New client connected from 172.18.0.7:42629 as auto-4233B435-4042-F611-3AFF-FB3CBE1952C3 (p2, c1, k60).
+1764021773: Client auto-4233B435-4042-F611-3AFF-FB3CBE1952C3 disconnected.
+1764021774: New connection from 172.18.0.7:52803 on port 1883.
+1764021774: New client connected from 172.18.0.7:52803 as auto-26CF80FE-ADB7-2B53-33BA-102EB7B808FE (p2, c1, k60).
+1764021774: Client auto-26CF80FE-ADB7-2B53-33BA-102EB7B808FE disconnected.
+1764021775: New connection from ::1:44902 on port 1883.
+1764021775: New client connected from ::1:44902 as auto-7BC196CB-3AF1-181A-E716-8EDB1857EEF2 (p2, c1, k60).
+1764021775: Client auto-7BC196CB-3AF1-181A-E716-8EDB1857EEF2 disconnected.
+1764021776: New connection from 172.18.0.7:38217 on port 1883.
+1764021776: New client connected from 172.18.0.7:38217 as auto-F04F0DB0-3146-0C59-5219-BD3F58D0C769 (p2, c1, k60).
+1764021776: Client auto-F04F0DB0-3146-0C59-5219-BD3F58D0C769 disconnected.
+1764021778: New connection from ::1:44908 on port 1883.
+1764021778: New client connected from ::1:44908 as auto-855D3BDA-81B0-8225-5117-4350993804A5 (p2, c1, k60).
+1764021778: Client auto-855D3BDA-81B0-8225-5117-4350993804A5 disconnected.
+1764021781: New connection from ::1:44912 on port 1883.
+1764021781: New client connected from ::1:44912 as auto-E73C55FA-A116-30B8-93D3-2707AC276C11 (p2, c1, k60).
+1764021781: Client auto-E73C55FA-A116-30B8-93D3-2707AC276C11 disconnected.
+1764021781: New connection from 172.18.0.7:38479 on port 1883.
+1764021781: New client connected from 172.18.0.7:38479 as auto-FDA61802-036D-6B48-F88D-C3963038B640 (p2, c1, k60).
+1764021781: Client auto-FDA61802-036D-6B48-F88D-C3963038B640 disconnected.
+1764021784: New connection from ::1:54568 on port 1883.
+1764021784: New client connected from ::1:54568 as auto-C1A5148F-0D26-3664-1D2B-52E07217B488 (p2, c1, k60).
+1764021784: Client auto-C1A5148F-0D26-3664-1D2B-52E07217B488 disconnected.
+1764021787: New connection from ::1:54578 on port 1883.
+1764021787: New client connected from ::1:54578 as auto-EEB887AB-501C-B5E9-4A26-55AE059BBF5B (p2, c1, k60).
+1764021787: Client auto-EEB887AB-501C-B5E9-4A26-55AE059BBF5B disconnected.
+1764021790: New connection from ::1:54588 on port 1883.
+1764021790: New client connected from ::1:54588 as auto-2E936A01-4883-86DD-9CB3-958A61FC2027 (p2, c1, k60).
+1764021790: Client auto-2E936A01-4883-86DD-9CB3-958A61FC2027 disconnected.
+1764021794: New connection from ::1:39740 on port 1883.
+1764021794: New client connected from ::1:39740 as auto-0431248C-04BF-3E92-2B60-FA1219A72179 (p2, c1, k60).
+1764021794: Client auto-0431248C-04BF-3E92-2B60-FA1219A72179 disconnected.
+1764021797: New connection from ::1:39756 on port 1883.
+1764021797: New client connected from ::1:39756 as auto-FCAD45BC-C3D6-E188-7357-6BC570785A7D (p2, c1, k60).
+1764021797: Client auto-FCAD45BC-C3D6-E188-7357-6BC570785A7D disconnected.
+1764021800: New connection from ::1:39760 on port 1883.
+1764021800: New client connected from ::1:39760 as auto-55865160-EA9F-04C2-385D-A84DB7EE83CC (p2, c1, k60).
+1764021800: Client auto-55865160-EA9F-04C2-385D-A84DB7EE83CC disconnected.
+1764021800: New connection from 172.18.0.7:55033 on port 1883.
+1764021800: New client connected from 172.18.0.7:55033 as auto-0D5C85E7-786C-57CA-01AE-EC6FCE3D4A41 (p2, c1, k60).
+1764021800: Client auto-0D5C85E7-786C-57CA-01AE-EC6FCE3D4A41 disconnected.
+1764021801: New connection from 172.18.0.7:54775 on port 1883.
+1764021801: New client connected from 172.18.0.7:54775 as auto-299CBD4B-0D7A-CAAB-6C23-A15D7EFEDACA (p2, c1, k60).
+1764021801: Client auto-299CBD4B-0D7A-CAAB-6C23-A15D7EFEDACA disconnected.
+1764021803: New connection from ::1:39764 on port 1883.
+1764021803: New client connected from ::1:39764 as auto-130D3FE4-52E5-BF0D-64E2-55A862C10ECC (p2, c1, k60).
+1764021803: Client auto-130D3FE4-52E5-BF0D-64E2-55A862C10ECC disconnected.
+1764021806: New connection from ::1:51584 on port 1883.
+1764021806: New client connected from ::1:51584 as auto-4122A34B-4010-303D-7605-74ADDD22CDD2 (p2, c1, k60).
+1764021806: Client auto-4122A34B-4010-303D-7605-74ADDD22CDD2 disconnected.
+1764021808: Client manager closed its connection.
+1764021809: New connection from ::1:51598 on port 1883.
+1764021809: New client connected from ::1:51598 as auto-F5EFA58F-900E-02FB-8DA9-A2A740CF1DFB (p2, c1, k60).
+1764021809: Client auto-F5EFA58F-900E-02FB-8DA9-A2A740CF1DFB disconnected.
+1764021812: New connection from ::1:51600 on port 1883.
+1764021812: New client connected from ::1:51600 as auto-EEDDCA40-EBFE-AADD-F0B0-117EA86FD853 (p2, c1, k60).
+1764021812: Client auto-EEDDCA40-EBFE-AADD-F0B0-117EA86FD853 disconnected.
+1764021815: New connection from ::1:52966 on port 1883.
+1764021815: New client connected from ::1:52966 as auto-A9D222A7-C294-5F99-D2A6-CE4909C4126A (p2, c1, k60).
+1764021815: Client auto-A9D222A7-C294-5F99-D2A6-CE4909C4126A disconnected.
+1764021817: Client led-subscriber closed its connection.
+1764021817: Client station1 closed its connection.
+1764021818: Client station2 closed its connection.
+1764021818: Client station3 closed its connection.
+1764021818: New connection from ::1:52972 on port 1883.
+1764021818: New client connected from ::1:52972 as auto-C5750F3C-0383-0092-2807-25D2703DF077 (p2, c1, k60).
+1764021818: Client auto-C5750F3C-0383-0092-2807-25D2703DF077 disconnected.
+1764021819: mosquitto version 2.0.22 terminating
+1764021819: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764021857: mosquitto version 2.0.22 starting
+1764021857: Config loaded from /mosquitto/config/mosquitto.conf.
+1764021857: Opening ipv4 listen socket on port 1883.
+1764021857: Opening ipv6 listen socket on port 1883.
+1764021857: Opening websockets listen socket on port 9001.
+1764021857: mosquitto version 2.0.22 running
+1764021860: New connection from ::1:33224 on port 1883.
+1764021860: New client connected from ::1:33224 as auto-3FE66095-B248-C17B-D179-A6BF20F91D6F (p2, c1, k60).
+1764021860: Client auto-3FE66095-B248-C17B-D179-A6BF20F91D6F disconnected.
+1764021861: New connection from 172.18.0.3:54351 on port 1883.
+1764021861: New client connected from 172.18.0.3:54351 as station3 (p2, c1, k60).
+1764021862: New connection from 172.18.0.4:59447 on port 1883.
+1764021862: New client connected from 172.18.0.4:59447 as station1 (p2, c1, k60).
+1764021862: New connection from 172.18.0.6:33807 on port 1883.
+1764021862: New client connected from 172.18.0.6:33807 as station2 (p2, c1, k60).
+1764021862: New connection from 172.18.0.5:54915 on port 1883.
+1764021862: New client connected from 172.18.0.5:54915 as led-subscriber (p2, c1, k60).
+1764021862: New connection from 172.18.0.7:54753 on port 1883.
+1764021862: New client connected from 172.18.0.7:54753 as manager (p2, c1, k60).
+1764021863: New connection from ::1:33226 on port 1883.
+1764021863: New client connected from ::1:33226 as auto-221D880F-8C47-8FF6-BD0C-AC1CE91E37A0 (p2, c1, k60).
+1764021863: Client auto-221D880F-8C47-8FF6-BD0C-AC1CE91E37A0 disconnected.
+1764021866: New connection from ::1:53586 on port 1883.
+1764021866: New client connected from ::1:53586 as auto-B9BFA40D-D6AE-CBCA-7B89-B7D5AE86F217 (p2, c1, k60).
+1764021866: Client auto-B9BFA40D-D6AE-CBCA-7B89-B7D5AE86F217 disconnected.
+1764021869: New connection from ::1:53596 on port 1883.
+1764021869: New client connected from ::1:53596 as auto-7F9542A5-CFDD-7B8F-9EC0-4B329603B7A3 (p2, c1, k60).
+1764021869: Client auto-7F9542A5-CFDD-7B8F-9EC0-4B329603B7A3 disconnected.
+1764021873: New connection from ::1:53600 on port 1883.
+1764021873: New client connected from ::1:53600 as auto-4E498012-7ECE-3369-3B56-97CCEE027426 (p2, c1, k60).
+1764021873: Client auto-4E498012-7ECE-3369-3B56-97CCEE027426 disconnected.
+1764021876: New connection from ::1:45032 on port 1883.
+1764021876: New client connected from ::1:45032 as auto-B6CED91E-40AF-CD3A-3E06-2D0F5EC119FF (p2, c1, k60).
+1764021876: Client auto-B6CED91E-40AF-CD3A-3E06-2D0F5EC119FF disconnected.
+1764021879: New connection from ::1:45038 on port 1883.
+1764021879: New client connected from ::1:45038 as auto-1A899474-AA79-C19E-C80C-D6CCAEDE2D33 (p2, c1, k60).
+1764021879: Client auto-1A899474-AA79-C19E-C80C-D6CCAEDE2D33 disconnected.
+1764021882: New connection from ::1:45054 on port 1883.
+1764021882: New client connected from ::1:45054 as auto-B7D8D04C-FB30-4D4E-F634-1CFDBF1AB650 (p2, c1, k60).
+1764021882: Client auto-B7D8D04C-FB30-4D4E-F634-1CFDBF1AB650 disconnected.
+1764021883: New connection from 172.18.0.7:48447 on port 1883.
+1764021883: New client connected from 172.18.0.7:48447 as auto-20E74826-D3BA-DDC3-BDC4-B90477BF7247 (p2, c1, k60).
+1764021883: Client auto-20E74826-D3BA-DDC3-BDC4-B90477BF7247 disconnected.
+1764021885: New connection from ::1:34232 on port 1883.
+1764021885: New client connected from ::1:34232 as auto-49595B34-E7A8-F8FB-0FB0-EE51313799CA (p2, c1, k60).
+1764021885: Client auto-49595B34-E7A8-F8FB-0FB0-EE51313799CA disconnected.
+1764021888: New connection from ::1:34240 on port 1883.
+1764021888: New client connected from ::1:34240 as auto-5098EAF6-251D-3632-34C8-DE2DE9D377B8 (p2, c1, k60).
+1764021888: Client auto-5098EAF6-251D-3632-34C8-DE2DE9D377B8 disconnected.
+1764021891: New connection from ::1:34242 on port 1883.
+1764021891: New client connected from ::1:34242 as auto-1EC61E52-C501-BEF4-7405-675F745041B3 (p2, c1, k60).
+1764021891: Client auto-1EC61E52-C501-BEF4-7405-675F745041B3 disconnected.
+1764021894: New connection from ::1:36504 on port 1883.
+1764021894: New client connected from ::1:36504 as auto-DE610A13-0FE2-6588-21DC-0BF18785069E (p2, c1, k60).
+1764021894: Client auto-DE610A13-0FE2-6588-21DC-0BF18785069E disconnected.
+1764021897: New connection from 172.18.0.7:38713 on port 1883.
+1764021897: New client connected from 172.18.0.7:38713 as auto-EC9F9796-4027-D151-4B33-4033822C98C1 (p2, c1, k60).
+1764021897: Client auto-EC9F9796-4027-D151-4B33-4033822C98C1 disconnected.
+1764021897: New connection from ::1:36510 on port 1883.
+1764021897: New client connected from ::1:36510 as auto-F7A9583D-1F16-17CF-59C6-121C0FECDB1E (p2, c1, k60).
+1764021897: Client auto-F7A9583D-1F16-17CF-59C6-121C0FECDB1E disconnected.
+1764021900: New connection from ::1:36514 on port 1883.
+1764021900: New client connected from ::1:36514 as auto-6CA8B29D-E9CB-2F87-2931-5A5C2F4FC7EF (p2, c1, k60).
+1764021900: Client auto-6CA8B29D-E9CB-2F87-2931-5A5C2F4FC7EF disconnected.
+1764021903: New connection from ::1:36518 on port 1883.
+1764021903: New client connected from ::1:36518 as auto-60AA43B0-ADF1-99F0-1D31-D3EC14C2301B (p2, c1, k60).
+1764021903: Client auto-60AA43B0-ADF1-99F0-1D31-D3EC14C2301B disconnected.
+1764021906: New connection from ::1:58210 on port 1883.
+1764021906: New client connected from ::1:58210 as auto-2C552362-BAD2-7B9B-63F3-66552820FC09 (p2, c1, k60).
+1764021906: Client auto-2C552362-BAD2-7B9B-63F3-66552820FC09 disconnected.
+1764021909: New connection from ::1:58220 on port 1883.
+1764021909: New client connected from ::1:58220 as auto-49095F12-8597-23C7-465D-C35A37E82D58 (p2, c1, k60).
+1764021909: Client auto-49095F12-8597-23C7-465D-C35A37E82D58 disconnected.
+1764021912: New connection from ::1:58236 on port 1883.
+1764021912: New client connected from ::1:58236 as auto-982C741D-E5FE-70B1-129E-B15C030E6878 (p2, c1, k60).
+1764021912: Client auto-982C741D-E5FE-70B1-129E-B15C030E6878 disconnected.
+1764021916: New connection from ::1:33584 on port 1883.
+1764021916: New client connected from ::1:33584 as auto-9D9EC4DE-2C84-3CC9-6A91-7F33F3E6E20D (p2, c1, k60).
+1764021916: Client auto-9D9EC4DE-2C84-3CC9-6A91-7F33F3E6E20D disconnected.
+1764021919: New connection from ::1:33594 on port 1883.
+1764021919: New client connected from ::1:33594 as auto-6242A6C3-E2FB-EF3E-51F4-179486F179E8 (p2, c1, k60).
+1764021919: Client auto-6242A6C3-E2FB-EF3E-51F4-179486F179E8 disconnected.
+1764021922: New connection from ::1:33596 on port 1883.
+1764021922: New client connected from ::1:33596 as auto-DA3B21AC-EBA4-C11F-8DCE-562D047D283D (p2, c1, k60).
+1764021922: Client auto-DA3B21AC-EBA4-C11F-8DCE-562D047D283D disconnected.
+1764021925: New connection from ::1:47880 on port 1883.
+1764021925: New client connected from ::1:47880 as auto-A7630490-547E-C11C-EB01-5B895EAF66A2 (p2, c1, k60).
+1764021925: Client auto-A7630490-547E-C11C-EB01-5B895EAF66A2 disconnected.
+1764021928: New connection from ::1:47896 on port 1883.
+1764021928: New client connected from ::1:47896 as auto-01DCE2F5-F2C5-FF9A-0B13-9BD587E39D16 (p2, c1, k60).
+1764021928: Client auto-01DCE2F5-F2C5-FF9A-0B13-9BD587E39D16 disconnected.
+1764021931: New connection from ::1:47898 on port 1883.
+1764021931: New client connected from ::1:47898 as auto-C28914EB-BD08-9030-C652-774CF245DE90 (p2, c1, k60).
+1764021931: Client auto-C28914EB-BD08-9030-C652-774CF245DE90 disconnected.
+1764021934: New connection from ::1:40224 on port 1883.
+1764021934: New client connected from ::1:40224 as auto-A5B00C1E-9662-0C84-589A-6D4029C85AB6 (p2, c1, k60).
+1764021934: Client auto-A5B00C1E-9662-0C84-589A-6D4029C85AB6 disconnected.
+1764021937: New connection from ::1:40238 on port 1883.
+1764021937: New client connected from ::1:40238 as auto-FF049F57-6C71-03BC-BB05-2CED08CAD3AF (p2, c1, k60).
+1764021937: Client auto-FF049F57-6C71-03BC-BB05-2CED08CAD3AF disconnected.
+1764021940: New connection from ::1:40240 on port 1883.
+1764021940: New client connected from ::1:40240 as auto-D7481941-25D2-1AC5-19AA-C625CF6FA42E (p2, c1, k60).
+1764021940: Client auto-D7481941-25D2-1AC5-19AA-C625CF6FA42E disconnected.
+1764021943: New connection from 172.18.0.7:35125 on port 1883.
+1764021943: New client connected from 172.18.0.7:35125 as auto-B70F69C4-ACE9-C7D4-F163-BF8493C30792 (p2, c1, k60).
+1764021943: Client auto-B70F69C4-ACE9-C7D4-F163-BF8493C30792 disconnected.
+1764021943: New connection from ::1:40250 on port 1883.
+1764021943: New client connected from ::1:40250 as auto-57D69354-ADBB-1D37-373A-E491D664EE75 (p2, c1, k60).
+1764021943: Client auto-57D69354-ADBB-1D37-373A-E491D664EE75 disconnected.
+1764021946: New connection from ::1:35176 on port 1883.
+1764021946: New client connected from ::1:35176 as auto-A6E89EED-43EB-83DC-B797-872C3252AB7F (p2, c1, k60).
+1764021946: Client auto-A6E89EED-43EB-83DC-B797-872C3252AB7F disconnected.
+1764021947: New connection from 172.18.0.7:41289 on port 1883.
+1764021947: New client connected from 172.18.0.7:41289 as auto-900418EE-7FBF-9EEA-54DD-F3746B0A47F3 (p2, c1, k60).
+1764021947: Client auto-900418EE-7FBF-9EEA-54DD-F3746B0A47F3 disconnected.
+1764021949: New connection from ::1:35184 on port 1883.
+1764021949: New client connected from ::1:35184 as auto-D3AA655C-5743-0F3D-9386-1DCF1150844D (p2, c1, k60).
+1764021949: Client auto-D3AA655C-5743-0F3D-9386-1DCF1150844D disconnected.
+1764021952: New connection from 172.18.0.7:52155 on port 1883.
+1764021952: New client connected from 172.18.0.7:52155 as auto-4435FB0E-7BAD-A9B3-9414-C3C88343F2D3 (p2, c1, k60).
+1764021952: Client auto-4435FB0E-7BAD-A9B3-9414-C3C88343F2D3 disconnected.
+1764021952: New connection from ::1:35188 on port 1883.
+1764021952: New client connected from ::1:35188 as auto-13A452A9-32E1-17F6-29DB-B5EC044C2AE0 (p2, c1, k60).
+1764021952: Client auto-13A452A9-32E1-17F6-29DB-B5EC044C2AE0 disconnected.
+1764021955: New connection from ::1:58868 on port 1883.
+1764021955: New client connected from ::1:58868 as auto-DC23D1B5-CC43-17C8-866E-D71857509F53 (p2, c1, k60).
+1764021955: Client auto-DC23D1B5-CC43-17C8-866E-D71857509F53 disconnected.
+1764021959: New connection from ::1:58880 on port 1883.
+1764021959: New client connected from ::1:58880 as auto-3FEBBFB2-74DC-A5D8-FCA8-9144BEF205F0 (p2, c1, k60).
+1764021959: Client auto-3FEBBFB2-74DC-A5D8-FCA8-9144BEF205F0 disconnected.
+1764021962: New connection from ::1:58882 on port 1883.
+1764021962: New client connected from ::1:58882 as auto-AD644CED-B1B1-7E2F-95D2-D042228EA375 (p2, c1, k60).
+1764021962: Client auto-AD644CED-B1B1-7E2F-95D2-D042228EA375 disconnected.
+1764021965: New connection from ::1:42474 on port 1883.
+1764021965: New client connected from ::1:42474 as auto-E0D37C3F-E0EC-F343-881F-FC965CB0A8C6 (p2, c1, k60).
+1764021965: Client auto-E0D37C3F-E0EC-F343-881F-FC965CB0A8C6 disconnected.
+1764021966: New connection from 172.18.0.7:59723 on port 1883.
+1764021966: New client connected from 172.18.0.7:59723 as auto-7BC7FCE1-DCE1-9CA2-B0B8-5F9F8027A289 (p2, c1, k60).
+1764021966: Client auto-7BC7FCE1-DCE1-9CA2-B0B8-5F9F8027A289 disconnected.
+1764021967: New connection from 172.18.0.7:39625 on port 1883.
+1764021967: New client connected from 172.18.0.7:39625 as auto-5F037B16-FFCB-FA59-5395-863F49F77141 (p2, c1, k60).
+1764021967: Client auto-5F037B16-FFCB-FA59-5395-863F49F77141 disconnected.
+1764021967: New connection from 172.18.0.7:52039 on port 1883.
+1764021967: New client connected from 172.18.0.7:52039 as auto-2F4D4161-B02D-A319-FE53-EAF02B671BED (p2, c1, k60).
+1764021967: Client auto-2F4D4161-B02D-A319-FE53-EAF02B671BED disconnected.
+1764021967: New connection from 172.18.0.7:40871 on port 1883.
+1764021967: New client connected from 172.18.0.7:40871 as auto-349469DC-0F00-3543-B92F-74E82C547614 (p2, c1, k60).
+1764021967: Client auto-349469DC-0F00-3543-B92F-74E82C547614 disconnected.
+1764021967: New connection from 172.18.0.7:52249 on port 1883.
+1764021967: New client connected from 172.18.0.7:52249 as auto-75EA7B43-9459-EA06-8B84-81497F8E0620 (p2, c1, k60).
+1764021967: Client auto-75EA7B43-9459-EA06-8B84-81497F8E0620 disconnected.
+1764021967: New connection from 172.18.0.7:36539 on port 1883.
+1764021967: New client connected from 172.18.0.7:36539 as auto-EC5101A9-BFAE-DA58-08EF-5572874382A8 (p2, c1, k60).
+1764021967: Client auto-EC5101A9-BFAE-DA58-08EF-5572874382A8 disconnected.
+1764021968: New connection from ::1:42486 on port 1883.
+1764021968: New client connected from ::1:42486 as auto-D862BCEC-C602-8E66-92B0-20358348864E (p2, c1, k60).
+1764021968: Client auto-D862BCEC-C602-8E66-92B0-20358348864E disconnected.
+1764021971: New connection from ::1:42494 on port 1883.
+1764021971: New client connected from ::1:42494 as auto-F635F8B7-AA14-BAC6-1F1F-B508FD1D0C34 (p2, c1, k60).
+1764021971: Client auto-F635F8B7-AA14-BAC6-1F1F-B508FD1D0C34 disconnected.
+1764021974: New connection from ::1:57090 on port 1883.
+1764021974: New client connected from ::1:57090 as auto-328A00F1-61BD-33E6-1723-60BC1FC78051 (p2, c1, k60).
+1764021974: Client auto-328A00F1-61BD-33E6-1723-60BC1FC78051 disconnected.
+1764021974: New connection from 172.18.0.7:57435 on port 1883.
+1764021974: New client connected from 172.18.0.7:57435 as auto-D99C0CB8-D133-2AB5-351E-FEE507AF7A74 (p2, c1, k60).
+1764021974: Client auto-D99C0CB8-D133-2AB5-351E-FEE507AF7A74 disconnected.
+1764021975: New connection from 172.18.0.7:53685 on port 1883.
+1764021975: New client connected from 172.18.0.7:53685 as auto-B3F16B9D-93B6-7F80-3328-D905606B7291 (p2, c1, k60).
+1764021975: Client auto-B3F16B9D-93B6-7F80-3328-D905606B7291 disconnected.
+1764021975: New connection from 172.18.0.7:37231 on port 1883.
+1764021975: New client connected from 172.18.0.7:37231 as auto-3AAE77EB-2368-7DAF-6E0B-B19E267A43C7 (p2, c1, k60).
+1764021975: Client auto-3AAE77EB-2368-7DAF-6E0B-B19E267A43C7 disconnected.
+1764021975: New connection from 172.18.0.7:36197 on port 1883.
+1764021975: New client connected from 172.18.0.7:36197 as auto-1AD0DF68-F9E3-8453-DF1C-F4DB340086E2 (p2, c1, k60).
+1764021975: Client auto-1AD0DF68-F9E3-8453-DF1C-F4DB340086E2 disconnected.
+1764021975: New connection from 172.18.0.7:47987 on port 1883.
+1764021975: New client connected from 172.18.0.7:47987 as auto-68156FBF-8CBB-30A9-B508-E2AF8B3E8422 (p2, c1, k60).
+1764021975: Client auto-68156FBF-8CBB-30A9-B508-E2AF8B3E8422 disconnected.
+1764021975: New connection from 172.18.0.7:35571 on port 1883.
+1764021975: New client connected from 172.18.0.7:35571 as auto-EF5F91A4-6CB7-0294-BEAA-2E9C447184C1 (p2, c1, k60).
+1764021975: Client auto-EF5F91A4-6CB7-0294-BEAA-2E9C447184C1 disconnected.
+1764021975: New connection from 172.18.0.7:60703 on port 1883.
+1764021975: New client connected from 172.18.0.7:60703 as auto-24DB4EBE-B8FE-F88D-2E46-CFE95D8925F7 (p2, c1, k60).
+1764021975: Client auto-24DB4EBE-B8FE-F88D-2E46-CFE95D8925F7 disconnected.
+1764021977: New connection from ::1:57106 on port 1883.
+1764021977: New client connected from ::1:57106 as auto-DA74C95E-9CD5-007B-024A-27EB72723DB6 (p2, c1, k60).
+1764021977: Client auto-DA74C95E-9CD5-007B-024A-27EB72723DB6 disconnected.
+1764021977: New connection from 172.18.0.7:40645 on port 1883.
+1764021977: New client connected from 172.18.0.7:40645 as auto-BF3B15D5-6FB3-C83F-1653-2E393D1C7F06 (p2, c1, k60).
+1764021977: Client auto-BF3B15D5-6FB3-C83F-1653-2E393D1C7F06 disconnected.
+1764021980: New connection from ::1:57114 on port 1883.
+1764021980: New client connected from ::1:57114 as auto-278BABE9-B81A-09CD-A6BC-1DB5D7AD4764 (p2, c1, k60).
+1764021980: Client auto-278BABE9-B81A-09CD-A6BC-1DB5D7AD4764 disconnected.
+1764021983: New connection from ::1:57122 on port 1883.
+1764021983: New client connected from ::1:57122 as auto-2D394F2C-3023-6144-5D7E-9219185F6B45 (p2, c1, k60).
+1764021983: Client auto-2D394F2C-3023-6144-5D7E-9219185F6B45 disconnected.
+1764021986: New connection from ::1:58134 on port 1883.
+1764021986: New client connected from ::1:58134 as auto-63B5FC1A-7AAD-1FCD-FA19-683663240E70 (p2, c1, k60).
+1764021986: Client auto-63B5FC1A-7AAD-1FCD-FA19-683663240E70 disconnected.
+1764021989: New connection from ::1:58138 on port 1883.
+1764021989: New client connected from ::1:58138 as auto-3CE5463C-ABAE-A9F1-D060-F4FFC741E8C4 (p2, c1, k60).
+1764021989: Client auto-3CE5463C-ABAE-A9F1-D060-F4FFC741E8C4 disconnected.
+1764021989: New connection from 172.18.0.7:49071 on port 1883.
+1764021989: New client connected from 172.18.0.7:49071 as auto-D1C034E3-A2A5-7535-93FF-A7CB81AF230C (p2, c1, k60).
+1764021989: Client auto-D1C034E3-A2A5-7535-93FF-A7CB81AF230C disconnected.
+1764021991: New connection from 172.18.0.7:49507 on port 1883.
+1764021991: New client connected from 172.18.0.7:49507 as auto-F43B81E0-7F3F-A959-D383-3F046AC5F16C (p2, c1, k60).
+1764021991: Client auto-F43B81E0-7F3F-A959-D383-3F046AC5F16C disconnected.
+1764021992: New connection from ::1:58146 on port 1883.
+1764021992: New client connected from ::1:58146 as auto-54F3EABC-DFF4-BB08-96C4-3E75225E9A16 (p2, c1, k60).
+1764021992: Client auto-54F3EABC-DFF4-BB08-96C4-3E75225E9A16 disconnected.
+1764021995: New connection from ::1:52530 on port 1883.
+1764021995: New client connected from ::1:52530 as auto-65FEE645-E4AB-4DFF-CEB5-C0AD1F42AB4F (p2, c1, k60).
+1764021995: Client auto-65FEE645-E4AB-4DFF-CEB5-C0AD1F42AB4F disconnected.
+1764021998: New connection from ::1:52534 on port 1883.
+1764021998: New client connected from ::1:52534 as auto-15F87136-AF83-25EB-A002-B5A08BD06354 (p2, c1, k60).
+1764021998: Client auto-15F87136-AF83-25EB-A002-B5A08BD06354 disconnected.
+1764022001: New connection from ::1:52546 on port 1883.
+1764022001: New client connected from ::1:52546 as auto-9595729E-99A4-D69B-090E-458CA04C91C3 (p2, c1, k60).
+1764022001: Client auto-9595729E-99A4-D69B-090E-458CA04C91C3 disconnected.
+1764022001: New connection from 172.18.0.7:44103 on port 1883.
+1764022001: New client connected from 172.18.0.7:44103 as auto-CB77322C-B722-8966-6680-FCE83A58A23E (p2, c1, k60).
+1764022001: Client auto-CB77322C-B722-8966-6680-FCE83A58A23E disconnected.
+1764022005: New connection from ::1:46772 on port 1883.
+1764022005: New client connected from ::1:46772 as auto-7F6A309E-516E-1178-E4CB-A162FFB8F685 (p2, c1, k60).
+1764022005: Client auto-7F6A309E-516E-1178-E4CB-A162FFB8F685 disconnected.
+1764022008: New connection from ::1:46780 on port 1883.
+1764022008: New client connected from ::1:46780 as auto-ADF3D55D-44BD-1B7D-2651-E276C1E2F770 (p2, c1, k60).
+1764022008: Client auto-ADF3D55D-44BD-1B7D-2651-E276C1E2F770 disconnected.
+1764022011: New connection from ::1:46794 on port 1883.
+1764022011: New client connected from ::1:46794 as auto-66AD1932-CE92-8743-F623-D9A4003363AE (p2, c1, k60).
+1764022011: Client auto-66AD1932-CE92-8743-F623-D9A4003363AE disconnected.
+1764022014: New connection from ::1:36770 on port 1883.
+1764022014: New client connected from ::1:36770 as auto-E7444E11-9FDC-4072-042A-70D57EB14477 (p2, c1, k60).
+1764022014: Client auto-E7444E11-9FDC-4072-042A-70D57EB14477 disconnected.
+1764022017: Client manager closed its connection.
+1764022017: New connection from ::1:36776 on port 1883.
+1764022017: New client connected from ::1:36776 as auto-9CCE6E84-ACA6-C0B0-B2C7-49D9BCD0B475 (p2, c1, k60).
+1764022017: Client auto-9CCE6E84-ACA6-C0B0-B2C7-49D9BCD0B475 disconnected.
+1764022020: New connection from ::1:36788 on port 1883.
+1764022020: New client connected from ::1:36788 as auto-E3B86EDE-E8F6-9089-39D9-CED5ADB0B109 (p2, c1, k60).
+1764022020: Client auto-E3B86EDE-E8F6-9089-39D9-CED5ADB0B109 disconnected.
+1764022023: New connection from ::1:36802 on port 1883.
+1764022023: New client connected from ::1:36802 as auto-F9D1F936-2DBF-DC84-AD61-CBF6DCF61800 (p2, c1, k60).
+1764022023: Client auto-F9D1F936-2DBF-DC84-AD61-CBF6DCF61800 disconnected.
+1764022026: New connection from ::1:59028 on port 1883.
+1764022026: New client connected from ::1:59028 as auto-D6B232AB-C641-3A64-C8F3-4E56A39D956C (p2, c1, k60).
+1764022026: Client auto-D6B232AB-C641-3A64-C8F3-4E56A39D956C disconnected.
+1764022026: Client station1 closed its connection.
+1764022026: Client station3 closed its connection.
+1764022026: Client led-subscriber closed its connection.
+1764022026: Client station2 closed its connection.
+1764022028: mosquitto version 2.0.22 terminating
+1764022028: Saving in-memory database to /mosquitto/data//mosquitto.db.
