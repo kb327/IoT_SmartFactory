@@ -27,16 +27,17 @@ services:
     environment:
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
+    command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
     depends_on:
       mqtt-broker:
         condition: service_healthy
     restart: unless-stopped
 
-  station01:
+  station1:
     build: ./station
-    container_name: station01
+    container_name: station1
     environment:
-      - STATION_ID=station01
+      - STATION_ID=station1
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
     depends_on:
@@ -44,11 +45,11 @@ services:
         condition: service_healthy
     restart: unless-stopped
 
-  station02:
+  station2:
     build: ./station
-    container_name: station02
+    container_name: station2
     environment:
-      - STATION_ID=station02
+      - STATION_ID=station2
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
     depends_on:
@@ -56,11 +57,11 @@ services:
         condition: service_healthy
     restart: unless-stopped
 
-  station03:
+  station3:
     build: ./station
-    container_name: station03
+    container_name: station3
     environment:
-      - STATION_ID=station03
+      - STATION_ID=station3
       - MQTT_HOST=mqtt-broker
       - MQTT_PORT=1883
     depends_on:

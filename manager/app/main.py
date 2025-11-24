@@ -6,11 +6,11 @@ import time
 import socket
 import paho.mqtt.client as mqtt
 from pathlib import Path
-
+import os
 app = FastAPI(title="Smart Factory Manager")
 
-MQTT_HOST = "mqtt-broker"
-MQTT_PORT = 1883
+MQTT_HOST = os.getenv("MQTT_HOST", "mqtt-broker")
+MQTT_PORT = int(os.getenv("MQTT_PORT", 1883))
 
 # ostatni stan każdej stacji
 factory_data = {}
@@ -41,8 +41,9 @@ def on_message(client, userdata, msg):
         # dopisujemy do historii
         if station_id not in history:
             history[station_id] = []
-        history[station_id].append(payload)
-        history[station_id] = history[station_id][-100:]
+        if payload.get("temperature") is not None:
+            history[station_id].append(payload)
+            history[station_id] = history[station_id][-100:]
 
     except Exception as e:
         print("Error parsing sensor msg:", e)

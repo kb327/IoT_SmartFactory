@@ -17,38 +17,43 @@ current_state = "RUNNING"
 failure_reason = None
 
 
+last_temp = random.uniform(40, 60)
+last_vib = random.uniform(0.1, 0.3)
+last_pitch = random.uniform(1, 5)
+
+def bounded_change(value, min_val, max_val, step=2.0):
+    change = random.uniform(-step, step)
+    new = value + change
+    return max(min(new, max_val), min_val)
+
 def simulate_sensors():
-    """
-    Zwraca słownik z danymi sensorów i ewentualnie ustawia awarię.
-    """
     global current_state, failure_reason
+    global last_temp, last_vib, last_pitch
 
-    # generujemy tylko te dane, które mają wpływ na zatrzymanie
-    temp = random.uniform(30, 90)    # °C
-    vib = random.uniform(0, 1.3)     # wibracje
-    pitch = random.uniform(0, 25)    # przechył
-
-    # sprawdzamy progi tylko gdy stacja działa
     if current_state == "RUNNING":
-        if temp > 80:
-            current_state = "BROKEN"
-            failure_reason = f"Overheat: {temp:.1f} °C"
-        elif vib > 1.0:
-            current_state = "BROKEN"
-            failure_reason = f"High vibration: {vib:.2f}"
-        elif pitch > 20:
-            current_state = "BROKEN"
-            failure_reason = f"Unstable tilt: {pitch:.1f}°"
+        last_temp = bounded_change(last_temp, 35, 75)
+        last_vib = bounded_change(last_vib, 0.0, 0.9)
+        last_pitch = bounded_change(last_pitch, 0.0, 15)
 
-    data = {
+        # łagodniejsze progi awarii
+        if last_temp > 72:
+            current_state = "BROKEN"
+            failure_reason = f"Overheat: {last_temp:.1f} °C"
+        elif last_vib > 0.85:
+            current_state = "BROKEN"
+            failure_reason = f"High vibration: {last_vib:.2f}"
+        elif last_pitch > 13:
+            current_state = "BROKEN"
+            failure_reason = f"Unstable tilt: {last_pitch:.1f}°"
+
+    return {
         "station_id": STATION_ID,
-        "temperature": temp if current_state == "RUNNING" else None,
-        "vibration": vib if current_state == "RUNNING" else None,
-        "pitch": pitch if current_state == "RUNNING" else None,
+        "temperature": last_temp if current_state == "RUNNING" else None,
+        "vibration": last_vib if current_state == "RUNNING" else None,
+        "pitch": last_pitch if current_state == "RUNNING" else None,
         "state": current_state,
         "failure_reason": failure_reason,
     }
-    return data
 
 
 def on_connect(client, userdata, flags, rc):
@@ -96,14 +101,17 @@ client.loop_start()
 
 # główna pętla wysyłająca dane
 while True:
-    # jeśli STOPPED lub BROKEN → nie wysyłamy nowych odczytów sensorów
     if current_state == "RUNNING":
         data = simulate_sensors()
-        print(STATION_ID, "→ SENSOR:", data)
-        client.publish(SENSOR_TOPIC, json.dumps(data))
     else:
-        # nie wysyłamy nic – stacja zatrzymana/zepsuta
-        pass
+        data = {
+            "station_id": STATION_ID,
+            "temperature": None,
+            "vibration": None,
+            "pitch": None,
+            "state": current_state,
+            "failure_reason": failure_reason,
+        }
 
-    # wolniejsza zmiana danych, żeby było czytelniej na wykresie
-    time.sleep(3)
+    client.publish(SENSOR_TOPIC, json.dumps(data))
+    time.sleep(5)
