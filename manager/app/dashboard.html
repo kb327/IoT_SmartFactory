@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Factory Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            font-weight: 300;
+            margin-bottom: 20px;
+        }
+        #stations {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 6px rgba(0,0,0,0.1);
+            padding: 15px;
+            width: 360px;
+        }
+        .card h2 {
+            margin: 0 0 10px 0;
+            font-weight: 400;
+        }
+        .state {
+            font-weight: bold;
+        }
+        .state.RUNNING {
+            color: #2e7d32;
+        }
+        .state.STOPPED {
+            color: #1976d2;
+        }
+        .state.BROKEN {
+            color: #c62828;
+        }
+        .buttons {
+            margin: 10px 0;
+        }
+        button {
+            padding: 5px 10px;
+            margin-right: 5px;
+            border-radius: 4px;
+            border: none;
+            cursor: pointer;
+        }
+        button.stop {
+            background: #c62828;
+            color: white;
+        }
+        button.repair {
+            background: #2e7d32;
+            color: white;
+        }
+        button:disabled {
+            background: #cccccc;
+            color: #666666;
+            cursor: default;
+        }
+        .reason {
+            font-size: 0.9em;
+            color: #555;
+            min-height: 18px;
+        }
+        .charts {
+            margin-top: 10px;
+        }
+        .chart-wrapper {
+            margin-bottom: 10px;
+        }
+        .chart-wrapper canvas {
+            width: 100%;
+        }
+        @media (max-width: 800px) {
+            .card {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+<h1>Smart Factory – Dashboard</h1>
+
+<div id="stations"></div>
+
+<script>
+const charts = {}; // { stationId: {tempChart, vibChart, pitchChart} }
+
+function createOrUpdateCharts(stationId, history) {
+    const labels = history.map((h, idx) => idx.toString());
+    const temps = history.map(h => h.temperature ?? null);
+    const vibs  = history.map(h => h.vibration ?? null);
+    const pitch = history.map(h => h.pitch ?? null);
+
+    const tempCanvas  = document.getElementById(`chart_temp_${stationId}`);
+    const vibCanvas   = document.getElementById(`chart_vib_${stationId}`);
+    const pitchCanvas = document.getElementById(`chart_pitch_${stationId}`);
+
+    if (!charts[stationId]) {
+        charts[stationId] = {};
+
+        charts[stationId].tempChart = new Chart(tempCanvas, {
+            type: "line",
+            data: {
+                labels: labels,
+                datasets: [{ label: "Temperature", data: temps, borderWidth: 2 }]
+            },
+            options: { responsive: true, scales: { y: { beginAtZero: false } } }
+        });
+
+        charts[stationId].vibChart = new Chart(vibCanvas, {
+            type: "line",
+            data: {
+                labels: labels,
+                datasets: [{ label: "Vibration", data: vibs, borderWidth: 2 }]
+            },
+            options: { responsive: true, scales: { y: { beginAtZero: true } } }
+        });
+
+        charts[stationId].pitchChart = new Chart(pitchCanvas, {
+            type: "line",
+            data: {
+                labels: labels,
+                datasets: [{ label: "Pitch", data: pitch, borderWidth: 2 }]
+            },
+            options: { responsive: true, scales: { y: { beginAtZero: true } } }
+        });
+
+    } else {
+        const c = charts[stationId];
+        c.tempChart.data.labels = labels;
+        c.tempChart.data.datasets[0].data = temps;
+        c.tempChart.update();
+
+        c.vibChart.data.labels = labels;
+        c.vibChart.data.datasets[0].data = vibs;
+        c.vibChart.update();
+
+        c.pitchChart.data.labels = labels;
+        c.pitchChart.data.datasets[0].data = pitch;
+        c.pitchChart.update();
+    }
+}
+
+
+function sendCmd(stationId, cmd) {
+    fetch(`/api/cmd/${stationId}/${cmd}`, { method: "POST" });
+}
+
+
+function renderStations() {
+    fetch("/api/stations")
+        .then(r => r.json())
+        .then(stations => {
+            const container = document.getElementById("stations");
+            container.innerHTML = "";
+
+            const stationIds = Object.keys(stations).sort();
+
+            stationIds.forEach(id => {
+                const s = stations[id];
+                const state = s.state || "UNKNOWN";
+                const reason = s.failure_reason || "";
+
+                const card = document.createElement("div");
+                card.className = "card";
+
+                const stateClass = "state " + state;
+
+                const canStop   = (state === "RUNNING");
+                const canRepair = (state === "STOPPED" || state === "BROKEN");
+
+                // bezpieczne formatowanie wartości (żeby nie wywalało się na null)
+                const tempText  = (typeof s.temperature === "number")
+                    ? s.temperature.toFixed(1)
+                    : "-";
+                const vibText   = (typeof s.vibration === "number")
+                    ? s.vibration.toFixed(2)
+                    : "-";
+                const pitchText = (typeof s.pitch === "number")
+                    ? s.pitch.toFixed(1)
+                    : "-";
+
+                card.innerHTML = `
+                    <h2>${id}</h2>
+                    <p>Stan: <span class="${stateClass}">${state}</span></p>
+                    <p class="reason">${reason}</p>
+
+                    <div class="buttons">
+                        <button class="stop" onclick="sendCmd('${id}','STOP')" ${canStop ? "" : "disabled"}>
+                            ZATRZYMAJ
+                        </button>
+                        <button class="repair" onclick="sendCmd('${id}','REPAIR')" ${canRepair ? "" : "disabled"}>
+                            NAPRAW
+                        </button>
+                    </div>
+
+                    <div>
+                        <p>Ostatnie wartości (jeśli RUNNING):</p>
+                        <p>Temp: ${tempText}</p>
+                        <p>Vibration: ${vibText}</p>
+                        <p>Pitch: ${pitchText}</p>
+                    </div>
+
+                    <div class="charts">
+                        <div class="chart-wrapper">
+                            <canvas id="chart_temp_${id}"></canvas>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="chart_vib_${id}"></canvas>
+                        </div>
+                        <div class="chart-wrapper">
+                            <canvas id="chart_pitch_${id}"></canvas>
+                        </div>
+                    </div>
+                `;
+
+                container.appendChild(card);
+
+                // dociągamy historię i aktualizujemy wykresy
+                fetch(`/api/history/${id}`)
+                    .then(r => r.json())
+                    .then(hist => createOrUpdateCharts(id, hist));
+            });
+        });
+}
+
+// odświeżaj co 2 sekundy
+setInterval(renderStations, 2000);
+renderStations();
+</script>
+</body>
+</html>
