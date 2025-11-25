@@ -43,7 +43,7 @@ def on_message(client, userdata, msg):
             history[station_id] = []
         if payload.get("temperature") is not None:
             history[station_id].append(payload)
-            history[station_id] = history[station_id][-100:]
+            history[station_id] = history[station_id][-30:]
 
     except Exception as e:
         print("Error parsing sensor msg:", e)

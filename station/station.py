@@ -45,13 +45,13 @@ def simulate_sensors():
         last_pitch = bounded_change(last_pitch, 0.0, 10, step=0.5)
 
         # New failure thresholds (more realistic)
-        if last_temp > 69:
+        if last_temp > 52:
             current_state = "BROKEN"
             failure_reason = f"Overheat: {last_temp:.1f} °C"
-        elif last_vib > 0.50:
+        elif last_vib > 0.25:
             current_state = "BROKEN"
             failure_reason = f"High vibration: {last_vib:.2f}"
-        elif last_pitch > 8.5:
+        elif last_pitch > 4.5:
             current_state = "BROKEN"
             failure_reason = f"Unstable tilt: {last_pitch:.1f}°"
 
@@ -72,6 +72,7 @@ def on_connect(client, userdata, flags, rc):
 
 def on_message(client, userdata, msg):
     global current_state, failure_reason
+    global last_temp, last_vib, last_pitch
 
     try:
         payload = json.loads(msg.payload.decode())
@@ -85,6 +86,11 @@ def on_message(client, userdata, msg):
             # Naprawa — reset stanu
             current_state = "RUNNING"
             failure_reason = None
+
+            last_temp = random.uniform(40, 50)
+            last_vib = random.uniform(0.05, 0.10)
+            last_pitch = random.uniform(1, 3)
+            client.publish(SENSOR_TOPIC, json.dumps(simulate_sensors()))
 
     except Exception as e:
         print(f"{STATION_ID} error in on_message:", e, flush=True)

@@ -158,6 +158,7 @@ function createOrUpdateCharts(stationId, history) {
 
 function sendCmd(stationId, cmd) {
     fetch(`/api/cmd/${stationId}/${cmd}`, { method: "POST" });
+
 }
 
 
@@ -249,8 +250,8 @@ function renderStations() {
         });
 }
 
-// odświeżaj co 2 sekundy
-setInterval(renderStations, 1000);
+// odświeżaj co 1.4 sekundy
+setInterval(renderStations, 1400);
 renderStations();
 </script>
 </body>
